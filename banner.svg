@@ -31,14 +31,14 @@
   <g transform="translate(28, 24)">
     <!-- 印章徽章 -->
     <rect x="0" y="0" width="46" height="24" rx="4" fill="#1e2a24"/>
-    <text x="23" y="16" text-anchor="middle" fill="#f4f1e8" font-size="12" font-weight="700" class="mono">FZ</text>
-    <text x="58" y="16" fill="#5f675b" font-size="12" font-weight="600" letter-spacing="1.8" class="mono">punpunmaau // HARDWARE · DATA · AI LAB</text>
+    <text x="23" y="16" text-anchor="middle" fill="#f4f1e8" font-size="12" font-weight="700" class="mono">🐾</text>
+    <text x="58" y="16" fill="#5f675b" font-size="12" font-weight="600" letter-spacing="1.8" class="mono">PUNPUNMAAU // HARDWARE · MODS · AI LAB</text>
 
     <!-- 右上角状态灯 -->
     <g transform="translate(830, 0)">
       <rect x="0" y="0" width="218" height="24" rx="12" fill="#fffdf7" stroke="#1e2a24" stroke-width="1.2"/>
       <circle cx="16" cy="12" r="4.5" fill="#2e7d52" class="live-dot"/>
-      <text x="29" y="16" fill="#1e2a24" font-size="11" font-weight="700" letter-spacing="1" class="mono">SIGNAL: OPEN TO INTERN</text>
+      <text x="29" y="16" fill="#1e2a24" font-size="11" font-weight="700" letter-spacing="1" class="mono">SIGNAL: BUILDING LIVE</text>
     </g>
   </g>
 
@@ -47,21 +47,21 @@
 
   <!-- 左侧主标题与标签 -->
   <g transform="translate(28, 86)">
-    <text x="0" y="14" fill="#a34d36" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">BISTU · EIST TOP 20% · BEIJING</text>
+    <text x="0" y="14" fill="#a34d36" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">@HICOJUXY · PUNPUNMAAU.COM · BEIJING</text>
     <text x="0" y="58" fill="#1e2a24" font-size="33" font-weight="700" class="serif">把硬件、代码与数据</text>
     <text x="0" y="102" fill="#1e2a24" font-size="33" font-weight="700" class="serif">做成真正能落地的东西。</text>
 
     <!-- 印泥红小印章 -->
     <g transform="translate(382, 72) rotate(-5)">
       <rect x="0" y="0" width="54" height="24" rx="3" fill="none" stroke="#a34d36" stroke-width="1.6"/>
-      <text x="27" y="16" text-anchor="middle" fill="#a34d36" font-size="11" font-weight="700" class="serif">胖胖工坊</text>
+      <text x="27" y="16" text-anchor="middle" fill="#a34d36" font-size="11" font-weight="700" class="serif">胖胖猫</text>
     </g>
 
     <text x="0" y="136" fill="#5f675b" font-size="13.5" class="sans">
-      硬件开发实习生 × 百万阅读数据运营 × 400+ 订阅双语 Mod 开发者
+      嵌入式与硬件折腾者 × 400+ 订阅双语 Mod 开发者 × AI 实践者
     </text>
     <text x="0" y="158" fill="#5f675b" font-size="13.5" class="sans">
-      既能焊电路联调 STM32，也能用 Excel 透视表拆解 281.8 万流量增长。
+      既能联调 STM32 写客户端，也能拆解百万级数据与本地大模型。
     </text>
   </g>
 
@@ -77,7 +77,7 @@
     <circle cx="16" cy="14" r="4.5" fill="#d96b52"/>
     <circle cx="31" cy="14" r="4.5" fill="#d9b252"/>
     <circle cx="46" cy="14" r="4.5" fill="#6aa876"/>
-    <text x="232" y="18" text-anchor="middle" fill="#b7c5ba" font-size="11" class="mono">fei@fz-lab ~ % whoami</text>
+    <text x="232" y="18" text-anchor="middle" fill="#b7c5ba" font-size="11" class="mono">punpun@lab ~ % whoami</text>
 
     <!-- 终端输出内容 -->
     <g transform="translate(18, 50)" font-size="12" class="mono">
