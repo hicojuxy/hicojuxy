@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" role="img" aria-label="punpunmaau Signal Board">
+  <defs>
+    <!-- 格纹纸底图案 -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#202d24" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <!-- 邮票锯齿/虚线效果 -->
+    <linearGradient id="forestGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#244536"/>
+      <stop offset="100%" stop-color="#1b3328"/>
+    </linearGradient>
+    <style>
+      .serif { font-family: Georgia, "Songti SC", "SimSun", serif; }
+      .sans { font-family: "Avenir Next", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .live-dot { animation: pulseDot 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- 硬边位移阴影 -->
+  <rect x="10" y="10" width="1102" height="322" rx="10" fill="#1e2a24"/>
+  <!-- 主纸面容器 -->
+  <rect x="2" y="2" width="1102" height="322" rx="10" fill="#f4f1e8" stroke="#1e2a24" stroke-width="2"/>
+  <rect x="2" y="2" width="1102" height="322" rx="10" fill="url(#grid)"/>
+
+  <!-- 顶部状态栏 -->
+  <g transform="translate(28, 24)">
+    <!-- 印章徽章 -->
+    <rect x="0" y="0" width="46" height="24" rx="4" fill="#1e2a24"/>
+    <text x="23" y="16" text-anchor="middle" fill="#f4f1e8" font-size="12" font-weight="700" class="mono">FZ</text>
+    <text x="58" y="16" fill="#5f675b" font-size="12" font-weight="600" letter-spacing="1.8" class="mono">punpunmaau // HARDWARE · DATA · AI LAB</text>
+
+    <!-- 右上角状态灯 -->
+    <g transform="translate(830, 0)">
+      <rect x="0" y="0" width="218" height="24" rx="12" fill="#fffdf7" stroke="#1e2a24" stroke-width="1.2"/>
+      <circle cx="16" cy="12" r="4.5" fill="#2e7d52" class="live-dot"/>
+      <text x="29" y="16" fill="#1e2a24" font-size="11" font-weight="700" letter-spacing="1" class="mono">SIGNAL: OPEN TO INTERN</text>
+    </g>
+  </g>
+
+  <!-- 分隔细线 -->
+  <line x1="28" y1="62" x2="1076" y2="62" stroke="#1e2a24" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- 左侧主标题与标签 -->
+  <g transform="translate(28, 86)">
+    <text x="0" y="14" fill="#a34d36" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">BISTU · EIST TOP 20% · BEIJING</text>
+    <text x="0" y="58" fill="#1e2a24" font-size="33" font-weight="700" class="serif">把硬件、代码与数据</text>
+    <text x="0" y="102" fill="#1e2a24" font-size="33" font-weight="700" class="serif">做成真正能落地的东西。</text>
+
+    <!-- 印泥红小印章 -->
+    <g transform="translate(382, 72) rotate(-5)">
+      <rect x="0" y="0" width="54" height="24" rx="3" fill="none" stroke="#a34d36" stroke-width="1.6"/>
+      <text x="27" y="16" text-anchor="middle" fill="#a34d36" font-size="11" font-weight="700" class="serif">胖胖工坊</text>
+    </g>
+
+    <text x="0" y="136" fill="#5f675b" font-size="13.5" class="sans">
+      硬件开发实习生 × 百万阅读数据运营 × 400+ 订阅双语 Mod 开发者
+    </text>
+    <text x="0" y="158" fill="#5f675b" font-size="13.5" class="sans">
+      既能焊电路联调 STM32，也能用 Excel 透视表拆解 281.8 万流量增长。
+    </text>
+  </g>
+
+  <!-- 右侧 macOS 风格终端框 -->
+  <g transform="translate(612, 80)">
+    <!-- 阴影 -->
+    <rect x="5" y="5" width="464" height="172" rx="8" fill="#1e2a24"/>
+    <!-- 主体 -->
+    <rect x="0" y="0" width="464" height="172" rx="8" fill="#1e2a24" stroke="#1e2a24" stroke-width="1.5"/>
+    <!-- 顶部标题栏 -->
+    <rect x="0" y="0" width="464" height="28" rx="8" fill="#2a3a31"/>
+    <rect x="0" y="18" width="464" height="10" fill="#2a3a31"/>
+    <circle cx="16" cy="14" r="4.5" fill="#d96b52"/>
+    <circle cx="31" cy="14" r="4.5" fill="#d9b252"/>
+    <circle cx="46" cy="14" r="4.5" fill="#6aa876"/>
+    <text x="232" y="18" text-anchor="middle" fill="#b7c5ba" font-size="11" class="mono">fei@fz-lab ~ % whoami</text>
+
+    <!-- 终端输出内容 -->
+    <g transform="translate(18, 50)" font-size="12" class="mono">
+      <text x="0" y="0">
+        <tspan fill="#95a889" font-weight="700">[HW]   </tspan>
+        <tspan fill="#f4f1e8">STM32 · FPGA · Robot Control · 10+ PC Builds</tspan>
+      </text>
+      <text x="0" y="26">
+        <tspan fill="#c0995b" font-weight="700">[CODE] </tspan>
+        <tspan fill="#f4f1e8">C / C++ / Qt / OpenCV / App / Mod (400+ subs)</tspan>
+      </text>
+      <text x="0" y="52">
+        <tspan fill="#e0896b" font-weight="700">[DATA] </tspan>
+        <tspan fill="#f4f1e8">2.818M Reads · 63 10k+ Hits · Power Query</tspan>
+      </text>
+      <text x="0" y="78">
+        <tspan fill="#7ec4cf" font-weight="700">[AI]   </tspan>
+        <tspan fill="#f4f1e8">DeepSeek Seminar Lead · Qwen Local Fine-tune</tspan>
+      </text>
+      <text x="0" y="106" fill="#95a889">
+        &gt; ready_to_ship --role="Hardware / Operations / AI"
+        <tspan fill="#f4f1e8">_</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- 底部 CURRENT LOOP 动效轨道 -->
+  <line x1="28" y1="274" x2="1076" y2="274" stroke="#1e2a24" stroke-opacity="0.16" stroke-width="1"/>
+
+  <g transform="translate(28, 298)">
+    <text x="0" y="4" fill="#5f675b" font-size="11" font-weight="700" letter-spacing="1.5" class="mono">CURRENT LOOP</text>
+
+    <!-- 虚线连接轨道 -->
+    <path id="loopPath" d="M 168 0 L 618 0" stroke="#1e2a24" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+
+    <!-- 动效红点 -->
+    <circle r="4.5" fill="#a34d36">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M 168 0 L 618 0"/>
+    </circle>
+
+    <!-- 四个节点 -->
+    <g transform="translate(168, 0)">
+      <rect x="-42" y="-11" width="84" height="22" rx="4" fill="#fffdf7" stroke="#1e2a24" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#1e2a24" font-size="10.5" font-weight="700" class="mono">HARDWARE</text>
+    </g>
+    <g transform="translate(318, 0)">
+      <rect x="-34" y="-11" width="68" height="22" rx="4" fill="#fffdf7" stroke="#1e2a24" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#1e2a24" font-size="10.5" font-weight="700" class="mono">CODE</text>
+    </g>
+    <g transform="translate(468, 0)">
+      <rect x="-34" y="-11" width="68" height="22" rx="4" fill="#fffdf7" stroke="#1e2a24" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#1e2a24" font-size="10.5" font-weight="700" class="mono">DATA</text>
+    </g>
+    <g transform="translate(618, 0)">
+      <rect x="-34" y="-11" width="68" height="22" rx="4" fill="#244536" stroke="#1e2a24" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#f4f1e8" font-size="10.5" font-weight="700" class="mono">SHIP</text>
+    </g>
+
+    <!-- 右下 CTA -->
+    <g transform="translate(848, -13)">
+      <rect x="0" y="0" width="200" height="26" rx="4" fill="#a34d36"/>
+      <text x="100" y="17" text-anchor="middle" fill="#fffdf7" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">PUNPUNMAAU.COM →</text>
+    </g>
+  </g>
+</svg>
