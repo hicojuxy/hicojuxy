@@ -1,0 +1,64 @@
+<!--
+  使用说明：
+  1. 在 GitHub 上新建一个与你「GitHub 用户名完全同名」的公开仓库（例如：yourname/yourname）
+  2. 将本目录下的 README.md 和 banner.svg 一起上传到该仓库根目录即可生效！
+-->
+
+<p align="center">
+  <a href="https://punpunmaau.com">
+    <img src="./banner.svg" alt="punpunmaau — punpunmaau.com" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>点击上方 Signal Board 打开 <b>punpunmaau.com</b> · 硬件开发 × 数据运营 × AI 实践 · Beijing, China</sub>
+</p>
+
+---
+
+## 👋 把硬件、代码与数据做成真正能落地的东西
+
+你好，我是 **punpunmaau / @hicojuxy**，北京信息科技大学「电子信息科学与技术」本科（专业前 **20%**，高数 **92 / 95**）。
+
+我喜欢跨越“纯写代码”和“纯做业务”的边界：
+在硬件侧，我做过 **STM32 物联网桌面端联调**、**自研手机 App 无线遥控机器人**，也为身边亲友装过 **10+ 台整机**；
+在业务与数据侧，我在港股上市公司 **医脉通** 复盘过 **281.8 万阅读量 / 63 篇 1w+ 爆款** 的年度数据，也从 **0 到 1** 参与过视频号落地；
+在开源与海外内容侧，我独立开发的中英双语策略游戏 Mod 已获 **2,000+ 浏览、400+ 订阅**。
+
+`HARDWARE` 懂底层硬件与电路 · `CODE` 能独立开发交付 · `DATA` 用数据验证假设 · `SHIP` 面向真实用户上线
+
+🌐 [punpunmaau.com](https://punpunmaau.com) · 🐙 [GitHub @hicojuxy](https://github.com/hicojuxy) · 📧 [hicojuxy31@gmail.com](mailto:hicojuxy31@gmail.com)
+
+---
+
+## ⭐ 代表作与实战经历
+
+| Project | 它解决什么 / 核心成果 | Live Proof |
+| :--- | :--- | :--- |
+| 📡 **物联网环境公众监督系统** | 天津软件科技实习：打通 **STM32 硬件 → 桌面客户端 → 后端存储** 全链路，实现环境数据实时采集与网格员巡检闭环 | ![Status](https://img.shields.io/badge/Internship-STM32%20%2B%20Desktop-151515?style=flat-square) |
+| 🤖 **自研 App 无线遥控机器人** | 从零独立完成机器人嵌入式控制逻辑（C）与系统联调，并自主设计开发**手机 App** 实现无线控制与交互 | ![Stack](https://img.shields.io/badge/Embedded-C%20%2B%20Mobile%20App-151515?style=flat-square) |
+| 🎮 **策略游戏双语 Mod（V3 / EU5）** | 为《维多利亚 3》《欧陆风云 5》独立策划开发并上线中英双语 Mod，面向海外玩家持续迭代 | ![Views](https://img.shields.io/badge/views-2000%2B-151515?style=flat-square) ![Subs](https://img.shields.io/badge/subs-400%2B-151515?style=flat-square) |
+| 📊 **医脉通健康内容与数据运营** | 复盘 2024 年度 **281.8 万阅读 / 79% 推荐占比 / 63 篇 1w+ 爆款**，协助执行 **12.1 万元** 商业推文，0→1 推进视频号 | ![Data](https://img.shields.io/badge/Reads-2.818M-151515?style=flat-square) |
+| 👁️ **Qt GUI + OpenCV + Pangolin 3D** | 基于 C++ / CMake 多模块构建，集成 Qt 桌面交互、OpenCV 图像处理与 Pangolin 3D 轨迹可视化 | ![Stack](https://img.shields.io/badge/C%2B%2B-Qt%20%2B%20OpenCV-151515?style=flat-square) |
+| ⚡ **5G 软切片调度算法（华为命题）** | 在端口带宽、切片带宽与时延约束下设计并实现调度算法，优化切片间时延隔离并最大化满足约束的切片数量 | ![Comp](https://img.shields.io/badge/Competition-Huawei%205G-151515?style=flat-square) |
+
+---
+
+## 🎯 我的核心优势
+
+- **软硬件协同 × 动手交付**：电子信息专业前 20%，熟悉 FPGA、嵌入式系统、STM32、C/C++ 与 Qt，亲手为亲友选配组装 **10 余台** PC，既懂底层原理也能定位排查硬件故障。
+- **数据敏感 × 业务复盘**：精通 **Excel（数据透视表、Power Query）**，在上市公司真实业务中完成过百万级阅读数据清洗、竞品对比分析与分发策略优化。
+- **AI 重度实践者**：在 **DeepSeek 发布初期** 担任校园 AI 研讨会小组长，带领同学做 Prompt 工程与效率实践；曾在本地部署并微调 **Qwen 开源大模型**，日常高频使用 AI Agent 与 AIGC 工具。
+- **跨文化沟通 × 主动担当**：多次出国（含赴美），雅思 **6.0** / CET-4，具备双语产品发布与海外用户沟通经验；团队缺思路时主动拆解方案并推进落地。
+
+---
+
+## 🛠️ 技术与工具栈
+
+`FPGA` · `STM32` · `Embedded C` · `C++` · `Java` · `Qt / GUI` · `OpenCV` · `CMake` · `Excel (PivotTables / Power Query)` · `CMS` · `LLM / AI Agent` · `Local Qwen Fine-tuning`
+
+---
+
+<p align="center">
+  <code>HARDWARE · CODE · DATA · SHIP — BUILD REAL THINGS</code>
+</p>
