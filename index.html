@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<meta name="robots" content="noindex">
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>punpunmaau · 胖胖猫的数字小屋</title>
@@ -222,6 +223,7 @@ body.night .stat-num{color:#8ad1ae}.stat-lbl{font-size:11.5px;color:var(--muted)
   .speech-bubble{max-width:100%;font-size:12px}
 }
 </style>
+<link rel="stylesheet" href="workshop/style.css"><script defer src="workshop/desk.js"></script>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -232,13 +234,13 @@ body.night .stat-num{color:#8ad1ae}.stat-lbl{font-size:11.5px;color:var(--muted)
       <span class="brand-stamp">PUNPUNMAAU</span>
       <span class="brand-name">胖胖猫的数字小屋</span>
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="workshop-nav">
       <a href="#stage">胖胖客厅</a>
       <a href="#about">关于工坊</a>
       <a href="#works">造物记录</a>
-      <a href="#contact">联系</a>
+      <a href="#lab">试玩台</a><a href="#writing">手记</a><a href="#album">相册</a><a href="#contact">联系</a>
     </div>
-    <div class="nav-actions">
+    <div class="nav-actions"><button class="pill-btn" id="menu-toggle" aria-controls="workshop-nav" aria-expanded="false">逛逛 ☰</button>
       <button class="pill-btn" id="themeBtn" title="切换昼夜模式">☾ 夜间</button>
       <a class="pill-btn" href="https://github.com/hicojuxy" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
@@ -410,45 +412,67 @@ body.night .stat-num{color:#8ad1ae}.stat-lbl{font-size:11.5px;color:var(--muted)
     </div>
   </section>
 
-  <!-- 02 造物记录 -->
-  <section class="sec" id="works">
-    <div class="sec-head">
-      <div><span class="sec-num">SECTION 02</span><h2 class="sec-title">造物与实验档案</h2></div>
-      <span class="sec-note">SELECTED EXPERIMENTS</span>
-    </div>
-    <div class="works-grid">
-      <article class="work-card">
-        <div>
-          <span class="work-tag">INTERACTIVE PET · WEB</span>
-          <h3 class="work-title">胖胖互动客厅 · Web 宠物小屋</h3>
-          <p class="work-desc">为胖胖专门设计的浏览器互动小舞台，支持触控抚摸反馈、自然语言口令触发与全套日常动作平滑切换。</p>
-        </div>
-        <div class="work-metrics">
-          <span class="m-pill">互动宠物</span><span class="m-pill">Web 全栈</span><span class="m-pill">Cloudflare Pages</span>
-        </div>
-      </article>
-      <article class="work-card">
-        <div>
-          <span class="work-tag">GAME MOD · LOCALIZATION</span>
-          <h3 class="work-title">策略游戏双语 Mod 生态维护</h3>
-          <p class="work-desc">从机制脚本编写、中英双语本地化到玩家社区反馈闭环，持续迭代更新，累计收获 2000+ 浏览与 400+ 真实玩家订阅。</p>
-        </div>
-        <div class="work-metrics">
-          <span class="m-pill">2000+ 浏览</span><span class="m-pill">400+ 订阅</span><span class="m-pill">双语维护</span>
-        </div>
-      </article>
-      <article class="work-card">
-        <div>
-          <span class="work-tag">HARDWARE &amp; AI LAB</span>
-          <h3 class="work-title">嵌入式硬件与 AI 工程实验</h3>
-          <p class="work-desc">涵盖硬件电路设计、通信协议调试、5G 软切片调度建模及多模态 AI 自动化工作流实践，代码持续整理开源中。</p>
-        </div>
-        <div class="work-metrics">
-          <span class="m-pill">嵌入式</span><span class="m-pill">算法调度</span><span class="m-pill">AI Agents</span>
-        </div>
-      </article>
-    </div>
-  </section>
+  <section class="sec extras" id="works">
+<div class="sec-head"><div><span class="sec-num">SECTION 02</span><h2 class="sec-title">造物与实验档案</h2></div><span class="sec-note">WORKSHOP / 06</span></div>
+<div class="sorter" aria-label="按项目类型筛选" role="group">
+<button type="button" data-cat="全部" aria-pressed="true">全部</button><button type="button" data-cat="硬件" aria-pressed="false">硬件</button><button type="button" data-cat="游戏" aria-pressed="false">游戏</button><button type="button" data-cat="网页" aria-pressed="false">网页</button><button type="button" data-cat="AI" aria-pressed="false">AI</button>
+<span id="count" role="status">6 件作品</span></div>
+<div class="works-grid catalogue">
+<a class="work-card" data-group="游戏" href="#treaty"><div class="cover rome"><small>NO. 01</small><img width="627" height="416" src="workshop/rome.webp" alt="" loading="lazy"></div><div class="entry"><div class="code">EU5 / MOD</div><h3 class="work-title">1261：裂土黎明</h3><p class="work-desc">城墙攻下来了，为什么和约上还拿不到这座城？试试我为 1261 年开局写的帝都规则。</p><strong>试签一份和约<span>↘</span></strong></div></a><a class="work-card" data-group="硬件" href="#drive"><div class="cover robot"><small>NO. 02</small><img width="627" height="416" src="workshop/robot.webp" alt="" loading="lazy"></div><div class="entry"><div class="code">C / MOBILE</div><h3 class="work-title">手机遥控机器人</h3><p class="work-desc">手机发指令，车上的 C 程序控制电机。把这条控制链做成了一个小游戏，来帮胖胖送冻干。</p><strong>开小车送冻干<span>↘</span></strong></div></a><a class="work-card" data-group="硬件" href="#note-sensor"><div class="cover stm32"><small>NO. 03</small><img width="627" height="416" src="workshop/stm32.webp" alt="" loading="lazy"></div><div class="entry"><div class="code">STM32 / IoT</div><h3 class="work-title">环境监测与巡检</h3><p class="work-desc">让巡检员在电脑上看到传感器的读数，再把记录送到后端。联调时，我从同一条采样开始查。</p><strong>看一次数据排查<span>↘</span></strong></div></a><a class="work-card" data-group="网页" href="#note-cat"><div class="cover notebook"><small>NO. 04</small><img width="627" height="416" src="workshop/notebook.webp" alt="" loading="lazy"></div><div class="entry"><div class="code">WEB / VIDEO</div><h3 class="work-title">胖胖的阳光客厅</h3><p class="work-desc">一个动作快结束，下一段视频已经准备好了。两台播放器轮流上场，胖胖才不会突然消失。</p><strong>拆开播放器看看<span>↘</span></strong></div></a><a class="work-card" data-group="AI" href="#note-qwen"><div class="cover qwen"><small>NO. 05</small><img width="627" height="416" src="workshop/qwen.webp" alt="" loading="lazy"></div><div class="entry"><div class="code">LOCAL / QWEN</div><h3 class="work-title">本地模型小实验</h3><p class="work-desc">在自己的电脑上运行 Qwen，尝试从版本公告里提取规则。怎样判断它有没有把限制条件读反？</p><strong>看一道测试题<span>↘</span></strong></div></a><a class="work-card" data-group="硬件" href="#note-vision"><div class="cover vision"><small>NO. 06</small><img width="627" height="416" src="workshop/vision.webp" alt="" loading="lazy"></div><div class="entry"><div class="code">C++ / QT</div><h3 class="work-title">视觉与三维轨迹</h3><p class="work-desc">用 Qt 做界面、OpenCV 读图、Pangolin 画轨迹。要把图像和轨迹对上，先给它们一只共同的钟。</p><strong>读工程笔记<span>↘</span></strong></div></a>
+</div></section>
+<section class="sec extras" id="lab">
+<div class="sec-head"><div><span class="sec-num">SECTION 03</span><h2 class="sec-title">工坊试玩台</h2></div><span class="sec-note">INTERACTIVE LAB</span></div>
+<div class="lab-box">
+<div class="switches" role="group" aria-label="切换实验">
+<button data-panel="drive" aria-pressed="true">01　遥控小车</button>
+<button data-panel="treaty" aria-pressed="false">02　帝都和约</button></div>
+<div class="station" id="drive">
+<div class="bench">
+<div class="readout"><span>ROVER / <b id="level">01</b></span><span>步数 <b id="steps">00</b></span></div>
+<div id="floor" tabindex="0" aria-label="小车路线图，方向键或 WASD 移动"></div>
+<div class="readout"><span id="position"></span><span id="best"></span></div>
+</div>
+<div class="panel-copy">
+<div class="code">ROBOT CONTROL　/　模拟操控</div>
+<h3>给胖胖送冻干</h3>
+<p>开小车绕过纸箱，先取走金色的冻干，再送到胖胖身边。用方向键、WASD 或下方按钮移动，也可以在地图上滑动。</p>
+<p class="status" id="route" role="status"></p>
+<div class="pad-row"><div class="pad" aria-label="方向控制" role="group"><button data-move="0" aria-label="向上">↑</button><button data-move="1" aria-label="向左">←</button><button data-move="2" aria-label="向下">↓</button><button data-move="3" aria-label="向右">→</button></div>
+<div class="flow"><button class="lab-btn" id="reset">重新开始 ↺</button><button class="lab-btn green" id="next">换一关 →</button></div></div>
+</div>
+</div>
+<div class="station" id="treaty" hidden>
+<div class="chart">
+<div class="readout"><span>1261 / 海峡示意图</span><span>非等比例</span></div>
+<svg viewBox="0 0 460 270" aria-hidden="true">
+<defs><pattern width="24" height="16" id="waves" patternUnits="userSpaceOnUse"><path d="M0 8q6-6 12 0t12 0" fill="none" stroke="#4a877a" opacity=".35"/></pattern></defs>
+<path fill="url(#waves)" d="M0 0H460V270H0z"/>
+<g fill="#f9e7b8" stroke="#354539" stroke-width="3" stroke-linejoin="round">
+<path d="M0 0H225L194 38L207 63L194 94L215 120L153 127L207 139L190 162L165 174L135 168L92 186L48 181L0 206"/>
+<path d="M460 0H269L250 39L269 77L257 110L291 144L278 169L302 203L382 222L410 217L460 237"/>
+</g>
+<g fill="#253c32" font-weight="700" font-size="15"><text x="36" y="61">欧洲侧</text><text x="332" y="61">亚洲侧</text><text x="32" y="150">君士坦丁堡</text><text x="309" y="159">于斯屈达尔</text><text x="134" y="236" letter-spacing="7" fill="#356052">马尔马拉海</text></g>
+<g fill="#d38f51" stroke="#26352d" stroke-width="2.5"><path d="M152 152v-35h8v9h8v-9h8v9h8v-9h8v35z"/><path d="M166 152v-11a6 6 0 0 1 12 0v11" fill="#fff1ce"/></g>
+<g id="west-flag" class="flag" transform="translate(128 93)"><path d="M0 0v-38h35l-8 10 8 10H0" stroke="#222e25" stroke-width="3"/></g>
+<g id="east-flag" class="flag" transform="translate(324 130)"><path d="M0 0v-38h35l-8 10 8 10H0" stroke="#222e25" stroke-width="3"/></g></svg>
+<div class="legend">红旗代表罗马或其附庸还控制着周边领地</div></div>
+<div class="panel-copy"><div class="code">EU5　/　1261：裂土黎明</div>
+<h3>这份和约能签吗？</h3><p>在 1261 年开局，拿下君士坦丁堡后还要满足两项条件，才能选择专用割让条款。试着改变战局。</p>
+<label class="meter">战争分数 <output id="score-val">100</output><input id="score" type="range" min="0" max="100" value="100"></label>
+<label class="claim"><input type="checkbox" id="west"> 罗马一方仍控制欧洲侧周边领地</label>
+<label class="claim"><input type="checkbox" id="east" checked> 罗马一方仍控制海峡对岸的周边领地</label>
+<p class="status" id="verdict" role="status"></p>
+<div class="ref-links"><a href="#note-treaty">读设计笔记 ↘</a><a href="https://hicojuxy.github.io/1261-update-notes/" target="_blank" rel="noopener">完整更新公告 ↗</a></div>
+</div></div></div></section>
+<section class="sec extras" id="writing">
+<div class="sec-head"><div><span class="sec-num">SECTION 04</span><h2 class="sec-title">工坊手记</h2></div><span class="sec-note">FIELD NOTES / 05</span></div>
+<div class="journal"><details id="note-cat"><summary><span class="index">01</span><h3>胖胖转完一圈，下一帧是怎么接上的？</h3><span class="code">WEB</span><span class="plus" aria-hidden="true">+</span></summary><div class="prose"><p>如果只有一个播放器，换动作时要先停掉当前画面，再装载下一段视频。网络一慢，胖胖就会在两个动作之间消失一下。</p><p>客厅里有两台重叠的播放器。第一台继续显示当前动作，第二台在背后加载下一段。等浏览器发出 canplay 事件，再让两台播放器交换前后位置。旧画面多留约三分之一秒，方便过渡。</p><p>连续点「喝水」「转圈」「睡觉」还有个小麻烦，最早请求的片段可能最后才准备好。每次切换我都会给请求编号，只有最新编号能上场。你可以回客厅试试，看看最后留下的是哪个动作。</p><a href="#stage">返回客厅 ↑</a></div></details><details id="note-treaty"><summary><span class="index">02</span><h3>一座城，为什么要看海峡两岸？</h3><span class="code">GAME MOD</span><span class="plus" aria-hidden="true">+</span></summary><div class="prose"><p>《1261：裂土黎明》里，攻占君士坦丁堡与在和约里取得君士坦丁堡是两件事。我想让玩家在围城以外，也需要考虑守军的退路和周围领地。</p><p>在 1261 年开局，普通割地条款不能带走这座城。专门的条款要求 100 战争分数。只要罗马或其附庸还控制任意一块周边领地，包括海峡对岸的于斯屈达尔，条款就不可选。</p><p>最容易漏看的是附庸的地。试着把战争分数拉满，再把海峡两侧的控制状态逐个切换。地图上的一小块地就能改变整份和约。</p><a href="#treaty">去试和约规则 ↑</a></div></details><details id="note-sensor"><summary><span class="index">03</span><h3>屏幕上显示 236 ℃，先查哪一层？</h3><span class="code">STM32</span><span class="plus" aria-hidden="true">+</span></summary><div class="prose"><p>做环境巡检客户端时，需要把 STM32 的采样、桌面显示和后端存储接在一起。用一个简化例子看看，三个地方数字相同，含义也可能不同。</p><p>假设协议规定，整数 236 表示 23.6 ℃。先记下采样编号，核对硬件发出的原始值，再对照客户端解析出的读数和后端返回的单位。只对比「最新一条」，很容易把相邻两次采样混在一起。</p><p>如果硬件发来 236，数据库存的也是约定的原始值 236，界面却写了 236 ℃，就应该检查显示层有没有补上单位换算。再用 −5 和 0 测一次，还能发现负值被当成无符号数、零被误判成空值的问题。</p><a href="#works">回到造物记录 ↑</a></div></details><details id="note-qwen"><summary><span class="index">04</span><h3>模型读懂了公告，还是只记住了数字？</h3><span class="code">LOCAL AI</span><span class="plus" aria-hidden="true">+</span></summary><div class="prose"><p>我在本地部署 Qwen 时，想找一个不靠主观打分的练习。游戏公告里有现成的材料，同一段文字经常同时出现时间、百分比和例外条件。</p><p>例如《东方的失败》里，「收复失地」要求控制至少四分之三的旧土，而且局势持续满五年。让模型只输出两个阈值、两个比较符和它们之间的逻辑关系。</p><p>检验时，给它三种情况。控制 80% 但只过了四年，不满足。过了六年但只控制 70%，也不满足。恰好 75% 且满五年，才满足。这样就能查出它有没有把「且」读成「或」，或漏掉等号。</p><a href="#treaty">看看另一条规则 ↑</a></div></details><details id="note-vision"><summary><span class="index">05</span><h3>摄像头朝左，轨迹却拐向右边</h3><span class="code">C++</span><span class="plus" aria-hidden="true">+</span></summary><div class="prose"><p>用 Qt、OpenCV 和 Pangolin 拼桌面工具时，画面会告诉你镜头看到了什么，轨迹会告诉你镜头往哪里走。两者对不上时，可以先把问题分成时间和空间两部分。</p><p>先给图像和位姿带上同一时基的时间戳，暂停在转弯处。假如轨迹总是慢几帧，就检查采集、排队和绘制的延迟。用帧序号强行配对，一旦有一边丢帧，后面就会不断错位。</p><p>如果每一帧都朝反方向拐，拿一段只沿单轴移动的测试数据，检查坐标轴方向和变换矩阵。相机在世界里的位置，和世界原点在相机里的位置，正好对应互逆的变换。</p><a href="#works">回到造物记录 ↑</a></div></details></div>
+</section>
+<section class="sec extras" id="album">
+<div class="sec-head"><div><span class="sec-num">SECTION 05</span><h2 class="sec-title">胖胖的相册</h2></div><span class="sec-note">PUNPUN / OFF DUTY</span></div>
+<div class="film"><button class="snap" data-photo="0"><img src="workshop/punpun-1.jpg" alt="趴在花被上的胖胖望着镜头" loading="lazy" width="640" height="480"><span><b>01</b>今天谁值班？</span></button><button class="snap" data-photo="1"><img src="workshop/punpun-6.jpg" alt="胖胖翘起弯弯的尾巴走过电脑桌" loading="lazy" width="640" height="480"><span><b>02</b>问号尾巴，巡逻中</span></button><button class="snap" data-photo="2"><img src="workshop/punpun-7.jpg" alt="胖胖在床上伸长前爪" loading="lazy" width="640" height="480"><span><b>03</b>这块地方归我了</span></button><button class="snap" data-photo="3"><img src="workshop/punpun-3.jpg" alt="胖胖抱着爪子窝在被子里" loading="lazy" width="640" height="480"><span><b>04</b>暂停营业，明天见</span></button></div>
+<dialog id="viewer" aria-labelledby="caption"><button id="dismiss" aria-label="关闭相册">×</button><img alt="" width="640" height="480"><div><button id="previous" aria-label="上一张">←</button><span id="caption" aria-live="polite"></span><button id="forward" aria-label="下一张">→</button></div></dialog>
+</section>
 </main>
 
 <!-- 页脚联系（严格去隐私化） -->
