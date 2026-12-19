@@ -27,6 +27,11 @@
 
 ### 到工坊玩一会儿
 
+<a href="https://punpunmaau.com/islands/"><img src="./assets/punpun-post.jpg" alt="从灯塔邮局到猫爪湾，驾驶胖胖号邮船探索五座岛" width="100%"></a>
+
+**[⛵ 开船去胖胖群岛 →](https://punpunmaau.com/islands/)**　五封信，五座岛。点岛名自动靠岸，或用方向键自己开船。集齐邮戳，就能带走一张盖着当天日期的航海明信片。
+
+
 <table>
 <tr>
 <td width="50%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
