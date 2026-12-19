@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>punpunmaau · 胖胖猫的数字小屋</title>
+<meta name="description" content="punpunmaau — 奶橘英短胖胖的线上客厅，以及硬件、游戏 Mod 与 AI 造物小屋。"/>
+<meta property="og:title" content="punpunmaau · 胖胖猫的数字小屋"/>
+<meta property="og:description" content="奶橘英短胖胖的线上客厅 · 硬件、游戏 Mod 与 AI 造物小屋"/>
+<meta property="og:image" content="https://punpunmaau.com/videos/poster_idle.jpg"/>
+<meta property="og:url" content="https://punpunmaau.com"/>
+<meta property="og:type" content="website"/>
+<link rel="canonical" href="https://punpunmaau.com"/>
+<style>
+:root{
+  --paper:#f4f1e8;--panel:#fffdf7;--surface-alt:#ebe6d9;--surface-hover:#fffaf0;
+  --ink:#1e2a24;--muted:#5a655d;--forest:#244536;--terracotta:#b35c3e;--ginger:#d99b66;
+  --border-soft:rgba(30,42,36,.16);--shadow-hard:6px 6px 0 #1e2a24;--shadow-hard-sm:4px 4px 0 #1e2a24;--shadow-hard-lg:9px 9px 0 #1e2a24;
+  --serif:Georgia,"Songti SC","STSong","SimSun",serif;
+  --sans:"Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --px:50%;--py:20%;
+}
+body.night{
+  --paper:#131c18;--panel:#1b2822;--surface-alt:#22322b;--surface-hover:#263931;
+  --ink:#e8e4d8;--muted:#9eb0a5;--forest:#3c6e57;--terracotta:#df8563;--ginger:#e4ad7a;
+  --border-soft:rgba(232,228,216,.16);--shadow-hard:6px 6px 0 #090e0c;--shadow-hard-sm:4px 4px 0 #090e0c;--shadow-hard-lg:9px 9px 0 #090e0c;
+}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{
+  background-color:var(--paper);
+  background-image:radial-gradient(620px circle at var(--px) var(--py),rgba(217,155,102,.16),transparent 65%),
+    linear-gradient(to right,rgba(30,42,36,.055) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(30,42,36,.055) 1px,transparent 1px);
+  background-size:100% 100%,42px 42px,42px 42px;
+  color:var(--ink);font-family:var(--sans);line-height:1.68;transition:background-color .35s,color .35s;overflow-x:hidden;
+}
+body.night{
+  background-image:radial-gradient(620px circle at var(--px) var(--py),rgba(228,173,122,.14),transparent 65%),
+    linear-gradient(to right,rgba(232,228,216,.05) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(232,228,216,.05) 1px,transparent 1px);
+}
+a{color:inherit;text-decoration:none}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--forest),var(--ginger),var(--terracotta));z-index:200}
+
+/* 顶部导航 */
+.nav-wrap{position:sticky;top:14px;z-index:100;display:flex;justify-content:center;padding:0 16px;margin-bottom:18px}
+.nav-pill{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;max-width:1160px;padding:10px 18px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);border:1.5px solid var(--ink);border-radius:999px;box-shadow:var(--shadow-hard-sm)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand-stamp{background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:12px;padding:3px 9px;border-radius:4px}
+.brand-name{font-family:var(--serif);font-size:16px}
+.nav-links{display:flex;align-items:center;gap:18px;font-size:13.5px;font-weight:600}
+.nav-links a{color:var(--muted);transition:color .2s}.nav-links a:hover{color:var(--ink)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.pill-btn{border:1.5px solid var(--ink);background:var(--surface-alt);color:var(--ink);font-family:var(--mono);font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;cursor:pointer;transition:transform .15s,background .2s}
+.pill-btn:hover{transform:translate(-1px,-1px);background:var(--panel)}
+.container{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* Hero + 100% 真实实景视频胖胖舞台 */
+.hero{display:grid;grid-template-columns:.82fr 1.18fr;gap:28px;align-items:stretch;padding:16px 0 28px}
+.hero-left{display:flex;flex-direction:column;justify-content:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:1.8px;color:var(--terracotta);text-transform:uppercase;margin-bottom:12px}
+.kicker-dot{width:8px;height:8px;border-radius:50%;background:#2e8b57;box-shadow:0 0 0 3px rgba(46,139,87,.22)}
+.hero-title-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.hero-title{font-family:var(--serif);font-size:clamp(36px,4.5vw,52px);line-height:1.1}
+.red-seal{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--terracotta);color:var(--terracotta);font-family:var(--serif);font-size:13px;font-weight:700;padding:4px 10px;border-radius:4px;transform:rotate(-5deg);letter-spacing:2px}
+.hero-sub{font-family:var(--serif);font-size:19px;color:var(--forest);font-weight:700;margin-bottom:14px;line-height:1.45}
+body.night .hero-sub{color:#8ad1ae}
+.hero-desc{font-size:14.4px;color:var(--muted);margin-bottom:20px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn-primary,.btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1.5px solid var(--ink);border-radius:8px;font-weight:700;font-size:13.6px;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:var(--shadow-hard-sm)}
+.btn-primary{background:var(--forest);color:#fffdf7}.btn-secondary{background:var(--panel);color:var(--ink)}
+.btn-primary:hover,.btn-secondary:hover{transform:translate(-2px,-2px);box-shadow:var(--shadow-hard)}
+
+/* 实景视频互动卡片 */
+.stage-card{background:var(--panel);border:1.5px solid var(--ink);border-radius:14px;box-shadow:var(--shadow-hard-lg);overflow:hidden;display:flex;flex-direction:column}
+.stage-bar{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;background:var(--surface-alt);border-bottom:1.5px solid var(--ink);gap:8px;flex-wrap:wrap}
+.stage-title{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.8px;display:flex;align-items:center;gap:8px}
+.live-badge{background:#c9422b;color:#fffdf7;font-size:10px;padding:2px 7px;border-radius:4px;letter-spacing:.8px;display:inline-flex;align-items:center;gap:5px}
+.live-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulseDot 1.6s infinite}
+@keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.25}}
+.stage-meta{display:flex;align-items:center;gap:6px}
+.mini-toggle{border:1px solid var(--ink);background:var(--panel);color:var(--ink);font-family:var(--mono);font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;cursor:pointer;transition:all .15s}
+.mini-toggle:hover,.mini-toggle.on{background:var(--forest);color:#fffdf7}
+.mini-toggle.sound-on{background:var(--terracotta);color:#fffdf7}
+
+/* 16:9 真猫实景视频双缓冲舞台 */
+.video-stage{position:relative;width:100%;aspect-ratio:16/9;background:#1a1612;overflow:hidden;cursor:pointer;touch-action:none;user-select:none}
+.cat-video{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  opacity:0;z-index:1;transition:opacity .32s ease;pointer-events:none;
+}
+.cat-video.active{opacity:1;z-index:2}
+
+/* 极简不遮挡猫脸的悬浮 HUD */
+.hud-tl{position:absolute;top:10px;left:10px;z-index:6;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none}
+.hud-chip{background:rgba(20,24,21,.64);color:#f9f5eb;border:1px solid rgba(255,253,247,.26);border-radius:999px;padding:3px 10px;font-family:var(--mono);font-size:11px;font-weight:600;backdrop-filter:blur(8px)}
+.hud-tr{position:absolute;top:10px;right:10px;z-index:6;display:flex;gap:6px;pointer-events:none}
+.cache-pill{background:rgba(20,24,21,.56);color:#e9dfcc;border:1px solid rgba(255,253,247,.22);border-radius:999px;padding:3px 9px;font-family:var(--mono);font-size:10.5px;backdrop-filter:blur(8px)}
+
+.hud-bottom{
+  position:absolute;bottom:10px;left:10px;right:10px;z-index:6;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;pointer-events:none;
+}
+.speech-bubble{
+  background:rgba(255,253,247,.9);color:#1e2a24;border:1.5px solid #1e2a24;
+  border-radius:10px;padding:6px 12px;font-size:12.6px;box-shadow:3px 3px 0 #1e2a24;
+  backdrop-filter:blur(6px);max-width:78%;
+}
+.speech-bubble strong{color:#b35c3e}
+.progress-ring{
+  background:rgba(20,24,21,.66);color:#fffdf7;border:1px solid rgba(255,253,247,.25);
+  border-radius:999px;padding:4px 10px;font-family:var(--mono);font-size:10.5px;backdrop-filter:blur(6px);white-space:nowrap;
+}
+
+/* 摸猫触控涟漪与爱心粒子 */
+.pet-ripple{
+  position:absolute;z-index:7;width:54px;height:54px;border-radius:50%;
+  border:2px solid rgba(255,235,195,.85);background:radial-gradient(circle,rgba(255,215,150,.35),transparent 70%);
+  transform:translate(-50%,-50%) scale(.4);pointer-events:none;animation:rippleOut .65s ease-out forwards;
+}
+@keyframes rippleOut{0%{opacity:.95;transform:translate(-50%,-50%) scale(.4)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.7)}}
+.float-heart{position:absolute;pointer-events:none;z-index:8;font-size:18px;animation:floatUp 1.05s ease-out forwards}
+@keyframes floatUp{0%{opacity:1;transform:translate(-50%,0) scale(.85)}100%{opacity:0;transform:translate(-50%,-58px) scale(1.35)}}
+
+/* 8 动作真视频指令栏 */
+.action-dock{
+  padding:10px 12px;background:var(--panel);border-top:1.5px solid var(--ink);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:7px;
+}
+.act-btn{
+  border:1.5px solid var(--ink);background:var(--surface-alt);color:var(--ink);
+  font-family:var(--sans);font-size:12.2px;font-weight:700;padding:7px 6px;border-radius:8px;
+  cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center;gap:5px;
+  box-shadow:2px 2px 0 var(--ink);
+}
+.act-btn:hover{transform:translate(-1px,-1px);background:var(--surface-hover);box-shadow:3px 3px 0 var(--ink)}
+.act-btn.active{background:var(--forest);color:#fffdf7;box-shadow:2px 2px 0 var(--ink)}
+.act-btn:active{transform:translate(1px,1px);box-shadow:none}
+
+/* 胖胖状态条 + 对话栏 */
+.vitals-row{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:7px 12px;background:var(--surface-alt);border-top:1px dashed var(--border-soft);
+  font-family:var(--mono);font-size:11px;color:var(--muted);
+}
+.vital-item{display:flex;align-items:center;gap:5px}
+.vital-bar{width:46px;height:6px;background:rgba(30,42,36,.15);border-radius:999px;overflow:hidden;border:1px solid var(--ink)}
+.vital-fill{height:100%;background:var(--forest);transition:width .35s}
+body.night .vital-fill{background:#6ec49c}
+
+.chat-bar{padding:10px 12px;background:var(--surface-alt);border-top:1.5px solid var(--ink);display:flex;flex-direction:column;gap:8px}
+.quick-prompts{display:flex;gap:6px;flex-wrap:wrap}
+.q-chip{border:1px solid var(--ink);background:var(--panel);color:var(--ink);font-size:11.5px;padding:3px 9px;border-radius:999px;cursor:pointer;transition:background .15s}
+.q-chip:hover{background:var(--ginger);color:#1e2a24}
+.chat-form{display:flex;gap:8px}
+.chat-input{flex:1;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);border-radius:7px;padding:7px 11px;font-size:13px;outline:none;font-family:var(--sans)}
+.chat-send{border:1.5px solid var(--ink);background:var(--forest);color:#fffdf7;font-family:var(--mono);font-size:12px;font-weight:700;padding:7px 14px;border-radius:7px;cursor:pointer}
+.chat-send:hover{background:var(--terracotta)}
+
+/* 双模式车票 */
+.tickets{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:8px 0 36px}
+.ticket{position:relative;display:grid;grid-template-columns:1fr 112px;border:1.5px solid var(--ink);border-radius:12px;box-shadow:var(--shadow-hard);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.ticket:hover{transform:translate(-2px,-3px);box-shadow:var(--shadow-hard-lg)}
+.ticket-light{background:var(--panel);color:var(--ink)}.ticket-dark{background:linear-gradient(135deg,#244536,#183025);color:#f4f1e8}
+.ticket-body{padding:18px 20px;border-right:1.5px dashed currentColor}
+.ticket-no{font-family:var(--mono);font-size:11px;opacity:.72;letter-spacing:1.5px;margin-bottom:6px}
+.ticket-title{font-family:var(--serif);font-size:20px;font-weight:700;margin-bottom:6px}
+.ticket-desc{font-size:13px;opacity:.85;margin-bottom:12px}
+.ticket-cta{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:700;padding:5px 10px;border:1px solid currentColor;border-radius:4px}
+.ticket-stub{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:16px 10px}
+.barcode{width:70px;height:44px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 5px,currentColor 5px 9px,transparent 9px 11px,currentColor 11px 12px,transparent 12px 16px,currentColor 16px 19px,transparent 19px 22px);opacity:.85}
+.stub-code{font-family:var(--mono);font-size:10px;letter-spacing:1.5px;opacity:.78}
+
+.marquee-wrap{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);background:var(--surface-alt);overflow:hidden;padding:10px 0;margin:8px 0 46px}
+.marquee-track{display:flex;gap:28px;width:max-content;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:1px;animation:scrollMarquee 30s linear infinite}
+@keyframes scrollMarquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-sep{color:var(--terracotta)}
+
+.sec{margin-bottom:60px;scroll-margin-top:86px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:24px;gap:16px;flex-wrap:wrap}
+.sec-num{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--terracotta);letter-spacing:2px;display:block;margin-bottom:2px}
+.sec-title{font-family:var(--serif);font-size:28px;line-height:1.2}.sec-note{font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.about-card,.now-card{background:var(--panel);border:1.5px solid var(--ink);border-radius:12px;box-shadow:var(--shadow-hard);padding:22px 24px}
+.dropcap::first-letter{float:left;font-family:var(--serif);font-size:46px;line-height:.9;padding-right:10px;padding-top:4px;color:var(--terracotta);font-weight:700}
+.about-text{font-size:14.8px;color:var(--ink);margin-bottom:16px}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:14px;border-top:1px dashed var(--border-soft)}
+.stat-box{background:var(--surface-alt);border:1px solid var(--ink);border-radius:8px;padding:10px;text-align:center}
+.stat-num{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--forest);line-height:1.2}
+body.night .stat-num{color:#8ad1ae}.stat-lbl{font-size:11.5px;color:var(--muted);margin-top:2px}
+.now-head{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--terracotta);letter-spacing:1.5px;margin-bottom:14px}
+.now-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.now-item{background:var(--surface-alt);border:1px solid var(--ink);border-radius:8px;padding:10px 12px;font-size:13.2px;display:flex;gap:10px;align-items:flex-start}
+.now-icon{font-size:16px;line-height:1.3}
+
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work-card{background:var(--panel);border:1.5px solid var(--ink);border-radius:12px;box-shadow:var(--shadow-hard);padding:20px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s,box-shadow .2s}
+.work-card:hover{transform:translate(-2px,-3px);box-shadow:var(--shadow-hard-lg)}
+.work-tag{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--terracotta);background:var(--surface-alt);border:1px solid var(--ink);padding:2px 8px;border-radius:4px;margin-bottom:10px}
+.work-title{font-family:var(--serif);font-size:19px;font-weight:700;margin-bottom:8px;line-height:1.35}
+.work-desc{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.work-metrics{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px;border-top:1px dashed var(--border-soft)}
+.m-pill{font-family:var(--mono);font-size:11px;background:var(--surface-alt);border:1px solid var(--ink);padding:2px 7px;border-radius:999px}
+
+.footer{border-top:1.5px solid var(--ink);background:var(--surface-alt);padding:34px 20px 42px;margin-top:20px}
+.footer-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap}
+.footer-links a{font-family:var(--mono);font-size:12.5px;font-weight:700;border:1.5px solid var(--ink);background:var(--panel);padding:6px 12px;border-radius:6px;box-shadow:var(--shadow-hard-sm);transition:transform .15s}
+.footer-links a:hover{transform:translate(-1px,-1px)}
+.footer-note{font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+@media(max-width:960px){
+  .hero,.about-grid,.tickets{grid-template-columns:1fr}
+  .works-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .stats-row{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+  .action-dock{grid-template-columns:repeat(2,1fr)}
+  .speech-bubble{max-width:100%;font-size:12px}
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="nav-wrap">
+  <nav class="nav-pill">
+    <a class="brand" href="#">
+      <span class="brand-stamp">PUNPUNMAAU</span>
+      <span class="brand-name">胖胖猫的数字小屋</span>
+    </a>
+    <div class="nav-links">
+      <a href="#stage">胖胖客厅</a>
+      <a href="#about">关于工坊</a>
+      <a href="#works">造物记录</a>
+      <a href="#contact">联系</a>
+    </div>
+    <div class="nav-actions">
+      <button class="pill-btn" id="themeBtn" title="切换昼夜模式">☾ 夜间</button>
+      <a class="pill-btn" href="https://github.com/hicojuxy" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </nav>
+</div>
+
+<main class="container">
+  <!-- Hero + 100% 真实高清实景胖胖互动舞台 -->
+  <section class="hero" id="stage">
+    <div class="hero-left">
+      <div class="kicker"><span class="kicker-dot"></span>PUNPUNMAAU · DIGITAL WORKSHOP</div>
+      <div class="hero-title-row">
+        <h1 class="hero-title">punpunmaau</h1>
+        <span class="red-seal">胖胖本尊</span>
+      </div>
+      <p class="hero-sub">一只爱翘问号尾巴的奶橘英短，和它的硬件、Mod 与 AI 造物小屋。</p>
+      <p class="hero-desc">
+        欢迎来做客！右侧是家里的小当家 <strong>胖胖</strong>——按住屏幕可以直接揉它的大脸盘子，也可以点下面的按钮给它倒水、喂冻干，或者叫它散步、转圈、打个盹。
+      </p>
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="triggerAction('drink', true)">💧 给胖胖倒水喝</button>
+        <button class="btn-secondary" onclick="triggerAction('eat', true)">🍖 投喂冻干猫粮</button>
+        <a class="btn-secondary" href="https://github.com/hicojuxy" target="_blank" rel="noopener">💻 GitHub @hicojuxy</a>
+      </div>
+    </div>
+
+    <!-- 右侧 100% 真实视频互动舞台 -->
+    <div class="stage-card">
+      <div class="stage-bar">
+        <div class="stage-title">
+          <span class="live-badge">LIVE</span>
+          <span>胖胖的阳光客厅</span>
+        </div>
+        <div class="stage-meta">
+          <button class="mini-toggle" id="soundBtn" title="开启或关闭真实原声">🔇 点击开原声</button>
+          <button class="mini-toggle" id="loopBtn" title="单动作循环或播完自动回待机">🔁 自动回待机</button>
+        </div>
+      </div>
+
+      <div class="video-stage" id="videoStage" title="按住滑动可以真实撸胖胖并解锁原声">
+        <video id="vidA" class="cat-video active" playsinline webkit-playsinline muted autoplay loop preload="auto"
+          poster="/hicojuxy/videos/poster_idle.jpg"></video>
+        <video id="vidB" class="cat-video" playsinline webkit-playsinline muted preload="auto"></video>
+
+        <div class="hud-tl">
+          <span class="hud-chip" id="stateLabel">🏠 待机发呆中</span>
+          <span class="hud-chip" id="moodLabel">🧡 心情 96%</span>
+        </div>
+        <div class="hud-tr">
+          <span class="cache-pill" id="cacheLabel">⚡ 预热 1/8</span>
+        </div>
+        <div class="hud-bottom">
+          <div class="speech-bubble" id="catSpeech"><strong>胖胖：</strong>喵？别光看着，点下面按钮喂我吃冻干，或者按住屏幕揉我大脸盘子～</div>
+          <div class="progress-ring" id="timerBadge">LOOP</div>
+        </div>
+      </div>
+
+      <!-- 8 大 100% 真实实景视频动作按钮 -->
+      <div class="action-dock" id="actionDock">
+        <button class="act-btn active" data-act="idle">🏠 待机</button>
+        <button class="act-btn" data-act="walk">🐾 四腿散步</button>
+        <button class="act-btn" data-act="drink">💧 伸舌喝水</button>
+        <button class="act-btn" data-act="eat">🍖 吃冻干粮</button>
+        <button class="act-btn" data-act="spin">🌀 360°转圈</button>
+        <button class="act-btn" data-act="toilet">🚽 猫砂刨砂</button>
+        <button class="act-btn" data-act="meow">😺 喵叫撸猫</button>
+        <button class="act-btn" data-act="sleep">💤 枕爪睡觉</button>
+      </div>
+
+      <!-- 胖胖实时状态条 -->
+      <div class="vitals-row">
+        <div class="vital-item"><span>🍖 饱食</span><div class="vital-bar"><div class="vital-fill" id="barHunger" style="width:78%"></div></div></div>
+        <div class="vital-item"><span>💧 水分</span><div class="vital-bar"><div class="vital-fill" id="barWater" style="width:72%"></div></div></div>
+        <div class="vital-item"><span>💗 亲密</span><div class="vital-bar"><div class="vital-fill" id="barBond" style="width:88%"></div></div></div>
+        <div class="vital-item" id="petCountLabel">🖐 已撸 0 次</div>
+      </div>
+
+      <!-- AI 胖胖对话指令条 -->
+      <div class="chat-bar">
+        <div class="quick-prompts">
+          <button class="q-chip" data-msg="胖胖转个圈给我看看大白屁股">🌀 转个圈</button>
+          <button class="q-chip" data-msg="快去喝点水">💧 去喝水</button>
+          <button class="q-chip" data-msg="开饭啦吃冻干">🍖 吃冻干</button>
+          <button class="q-chip" data-msg="去猫砂盆上个厕所">🚽 上厕所</button>
+          <button class="q-chip" data-msg="乖胖胖叫一声来听听">😺 叫一声</button>
+          <button class="q-chip" data-msg="困了去睡觉吧">💤 去睡觉</button>
+        </div>
+        <form class="chat-form" id="chatForm">
+          <input class="chat-input" id="chatInput" type="text" placeholder="和胖胖说话或下指令（如：走两步 / 喝水 / 吃饭 / 转圈 / 上厕所 / 睡觉）..." autocomplete="off"/>
+          <button class="chat-send" type="submit">发送</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 双模式车票 -->
+  <section class="tickets">
+    <a class="ticket ticket-light" href="#stage" onclick="triggerAction('spin', true)">
+      <div class="ticket-body">
+        <div class="ticket-no">TICKET NO. 01 · PUNPUN LIVING ROOM</div>
+        <div class="ticket-title">云吸家里的小胖胖</div>
+        <div class="ticket-desc">随时来客厅看看它在干嘛：喝水、吃冻干、四腿巡逻、露大白屁股转圈，或者在阳光下打盹。</div>
+        <span class="ticket-cta">🌀 让胖胖原地转一圈 →</span>
+      </div>
+      <div class="ticket-stub">
+        <span class="stub-code">LIVE-08</span>
+        <div class="barcode"></div>
+        <span class="stub-code">PUNPUN</span>
+      </div>
+    </a>
+    <a class="ticket ticket-dark" href="#works">
+      <div class="ticket-body">
+        <div class="ticket-no">TICKET NO. 02 · MAKER WORKSHOP</div>
+        <div class="ticket-title">硬件 · Mod · AI 造物档案</div>
+        <div class="ticket-desc">平时折腾嵌入式硬件、双语游戏 Mod 生态与 AI Agent 自动化实验，欢迎去 GitHub 逛逛。</div>
+        <span class="ticket-cta">查看造物记录 →</span>
+      </div>
+      <div class="ticket-stub">
+        <span class="stub-code">LAB-26</span>
+        <div class="barcode"></div>
+        <span class="stub-code">HICOJUXY</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- 跑马灯 -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>PUNPUNMAAU</span><span class="marquee-sep">✦</span>
+      <span>BRITISH SHORTHAIR</span><span class="marquee-sep">✦</span>
+      <span>EMBEDDED &amp; HARDWARE</span><span class="marquee-sep">✦</span>
+      <span>STEAM WORKSHOP MODS 2000+ VIEWS</span><span class="marquee-sep">✦</span>
+      <span>AI AGENT WORKFLOWS</span><span class="marquee-sep">✦</span>
+      <span>PUNPUNMAAU</span><span class="marquee-sep">✦</span>
+      <span>BRITISH SHORTHAIR</span><span class="marquee-sep">✦</span>
+      <span>EMBEDDED &amp; HARDWARE</span><span class="marquee-sep">✦</span>
+      <span>STEAM WORKSHOP MODS 2000+ VIEWS</span><span class="marquee-sep">✦</span>
+      <span>AI AGENT WORKFLOWS</span><span class="marquee-sep">✦</span>
+    </div>
+  </div>
+
+  <!-- 01 关于工坊 -->
+  <section class="sec" id="about">
+    <div class="sec-head">
+      <div><span class="sec-num">SECTION 01</span><h2 class="sec-title">关于这个数字小屋</h2></div>
+      <span class="sec-note">CAT FIRST · CODE SECOND</span>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <p class="about-text dropcap">
+          这里是 <strong>punpunmaau</strong> 的自留地。网站的名字直接来自家里那只圆滚滚、爱翘问号卷尾的奶橘白英短——<strong>胖胖</strong>。
+          除了把胖胖的日常搬到浏览器里随时云吸之外，我也在这里记录自己平时折腾的硬件小发明、策略游戏 Mod 以及各种好玩的 AI 实验。
+        </p>
+        <div class="stats-row">
+          <div class="stat-box"><div class="stat-num">8 种</div><div class="stat-lbl">胖胖日常动作</div></div>
+          <div class="stat-box"><div class="stat-num">2000+</div><div class="stat-lbl">Mod 累计浏览</div></div>
+          <div class="stat-box"><div class="stat-num">400+</div><div class="stat-lbl">创意工坊订阅</div></div>
+          <div class="stat-box"><div class="stat-num">100%</div><div class="stat-lbl">胖胖含猫量</div></div>
+        </div>
+      </div>
+      <div class="now-card">
+        <div class="now-head">NOW · 最近在捣鼓什么</div>
+        <ul class="now-list">
+          <li class="now-item"><span class="now-icon">🐱</span><span>把胖胖的日常搬进了这个个人主页，随时可以摸摸头、投喂冻干、听它打呼噜。</span></li>
+          <li class="now-item"><span class="now-icon">🎮</span><span>持续维护更新 Steam 创意工坊策略游戏双语 Mod，打磨数值与本地化体验。</span></li>
+          <li class="now-item"><span class="now-icon">⚡</span><span>探索 AI Agent 多工具编排、嵌入式软硬件结合与轻量全栈网页部署。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 造物记录 -->
+  <section class="sec" id="works">
+    <div class="sec-head">
+      <div><span class="sec-num">SECTION 02</span><h2 class="sec-title">造物与实验档案</h2></div>
+      <span class="sec-note">SELECTED EXPERIMENTS</span>
+    </div>
+    <div class="works-grid">
+      <article class="work-card">
+        <div>
+          <span class="work-tag">INTERACTIVE PET · WEB</span>
+          <h3 class="work-title">胖胖互动客厅 · Web 宠物小屋</h3>
+          <p class="work-desc">为胖胖专门设计的浏览器互动小舞台，支持触控抚摸反馈、自然语言口令触发与全套日常动作平滑切换。</p>
+        </div>
+        <div class="work-metrics">
+          <span class="m-pill">互动宠物</span><span class="m-pill">Web 全栈</span><span class="m-pill">Cloudflare Pages</span>
+        </div>
+      </article>
+      <article class="work-card">
+        <div>
+          <span class="work-tag">GAME MOD · LOCALIZATION</span>
+          <h3 class="work-title">策略游戏双语 Mod 生态维护</h3>
+          <p class="work-desc">从机制脚本编写、中英双语本地化到玩家社区反馈闭环，持续迭代更新，累计收获 2000+ 浏览与 400+ 真实玩家订阅。</p>
+        </div>
+        <div class="work-metrics">
+          <span class="m-pill">2000+ 浏览</span><span class="m-pill">400+ 订阅</span><span class="m-pill">双语维护</span>
+        </div>
+      </article>
+      <article class="work-card">
+        <div>
+          <span class="work-tag">HARDWARE &amp; AI LAB</span>
+          <h3 class="work-title">嵌入式硬件与 AI 工程实验</h3>
+          <p class="work-desc">涵盖硬件电路设计、通信协议调试、5G 软切片调度建模及多模态 AI 自动化工作流实践，代码持续整理开源中。</p>
+        </div>
+        <div class="work-metrics">
+          <span class="m-pill">嵌入式</span><span class="m-pill">算法调度</span><span class="m-pill">AI Agents</span>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<!-- 页脚联系（严格去隐私化） -->
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+    <div>
+      <div style="font-family:var(--serif);font-size:18px;font-weight:700;margin-bottom:4px">punpunmaau · 胖胖猫的数字小屋</div>
+      <div class="footer-note">Built with love for Punpun · Powered by Cloudflare Pages</div>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:hicojuxy31@gmail.com">✉ hicojuxy31@gmail.com</a>
+      <a href="https://github.com/hicojuxy" target="_blank" rel="noopener">⌥ GitHub @hicojuxy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // ===== 基础交互：滚动条、鼠标柔光、昼夜模式 =====
+  const progressBar = document.getElementById('scrollProgress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+  }, { passive: true });
+  window.addEventListener('pointermove', (e) => {
+    document.body.style.setProperty('--px', e.clientX + 'px');
+    document.body.style.setProperty('--py', e.clientY + 'px');
+  }, { passive: true });
+
+  const themeBtn = document.getElementById('themeBtn');
+  if (localStorage.getItem('punpun_theme') === 'night') {
+    document.body.classList.add('night');
+    themeBtn.textContent = '☀ 日间';
+  }
+  themeBtn.addEventListener('click', () => {
+    const isNight = document.body.classList.toggle('night');
+    themeBtn.textContent = isNight ? '☀ 日间' : '☾ 夜间';
+    localStorage.setItem('punpun_theme', isNight ? 'night' : 'day');
+  });
+
+  // ===== 8 段 100% 真实高清实景视频配置 =====
+  const CDN = '/hicojuxy/videos';
+  const ACTIONS = {
+    idle: {
+      file: 'idle.mp4',
+      label: '🏠 待机发呆中',
+      loop: true,
+      speech: '喵～我就安安静静蹲在阳光木地板上等你撸我。',
+      delta: {}
+    },
+    walk: {
+      file: 'walk.mp4',
+      label: '🐾 四腿巡逻散步',
+      loop: false,
+      speech: '翘起我的招牌问号卷尾，迈开四只小白短腿巡视领地！',
+      delta: { mood: 3, hunger: -2 }
+    },
+    drink: {
+      file: 'drink.mp4',
+      label: '💧 陶瓷碗伸舌喝水',
+      loop: false,
+      speech: '吧嗒吧嗒…粉舌头卷水喝真解渴，喝完舔舔小粉鼻头！',
+      delta: { water: 22, mood: 4 }
+    },
+    eat: {
+      file: 'eat.mp4',
+      label: '🍖 咔嚓咔嚓吃冻干',
+      loop: false,
+      speech: '哇是冻干加猫粮！鼓起大腮帮子咔嚓咔嚓全干掉！',
+      delta: { hunger: 25, mood: 6, bond: 3 }
+    },
+    spin: {
+      file: 'spin.mp4',
+      label: '🌀 原地 360° 立体转身',
+      loop: false,
+      speech: '看好了！正面、虎斑侧面、圆圆大白屁股加问号卷尾，360° 全方位展示！',
+      delta: { mood: 5, bond: 4 }
+    },
+    toilet: {
+      file: 'toilet.mp4',
+      label: '🚽 严肃蹲姿 + 刨猫砂',
+      loop: false,
+      speech: '嘘…本喵正在豆腐猫砂盆里办大事，拉完一定要认真刨砂埋好！',
+      delta: { hunger: -6, mood: 5 }
+    },
+    meow: {
+      file: 'meow.mp4',
+      label: '😺 仰头喵叫 & 眯眼呼噜',
+      loop: false,
+      speech: '喵呜～～被揉大脸盘子好舒服呀，给你听真猫呼噜声！',
+      delta: { mood: 8, bond: 6 }
+    },
+    sleep: {
+      file: 'sleep_v2.mp4',
+      label: '💤 阳光下枕爪熟睡',
+      loop: true,
+      speech: '呼噜…呼噜…在阳光木地板上团成毛球睡午觉最幸福了…Zzz',
+      delta: { mood: 5 }
+    }
+  };
+
+  // DOM 引用
+  const vidA = document.getElementById('vidA');
+  const vidB = document.getElementById('vidB');
+  const stage = document.getElementById('videoStage');
+  const stateLabel = document.getElementById('stateLabel');
+  const moodLabel = document.getElementById('moodLabel');
+  const cacheLabel = document.getElementById('cacheLabel');
+  const catSpeech = document.getElementById('catSpeech');
+  const timerBadge = document.getElementById('timerBadge');
+  const soundBtn = document.getElementById('soundBtn');
+  const loopBtn = document.getElementById('loopBtn');
+  const barHunger = document.getElementById('barHunger');
+  const barWater = document.getElementById('barWater');
+  const barBond = document.getElementById('barBond');
+  const petCountLabel = document.getElementById('petCountLabel');
+  const actButtons = [...document.querySelectorAll('.act-btn')];
+
+  let activeSlot = vidA;
+  let standbySlot = vidB;
+  let currentAction = 'idle';
+  let soundEnabled = false;
+  let forceLoop = false;
+  let switchSeq = 0;
+
+  // 状态数值
+  const vitals = { mood: 96, hunger: 78, water: 72, bond: 88, pets: 0 };
+  const clamp = (v) => Math.max(10, Math.min(100, Math.round(v)));
+  function updateVitals(delta = {}) {
+    if (delta.mood) vitals.mood = clamp(vitals.mood + delta.mood);
+    if (delta.hunger) vitals.hunger = clamp(vitals.hunger + delta.hunger);
+    if (delta.water) vitals.water = clamp(vitals.water + delta.water);
+    if (delta.bond) vitals.bond = clamp(vitals.bond + delta.bond);
+    moodLabel.textContent = `🧡 心情 ${vitals.mood}%`;
+    barHunger.style.width = vitals.hunger + '%';
+    barWater.style.width = vitals.water + '%';
+    barBond.style.width = vitals.bond + '%';
+    petCountLabel.textContent = `🖐 已撸 ${vitals.pets} 次`;
+  }
+
+  // ===== 后台静默 Blob 预缓存，实现 0ms 秒切无缓冲 =====
+  const blobCache = new Map();
+  let cachedCount = 0;
+  function getVideoUrl(key) {
+    return blobCache.get(key) || `${CDN}/${ACTIONS[key].file}`;
+  }
+  async function warmCache() {
+    const order = ['idle', 'drink', 'eat', 'walk', 'spin', 'meow', 'toilet', 'sleep'];
+    for (const key of order) {
+      try {
+        const res = await fetch(`${CDN}/${ACTIONS[key].file}`, { mode: 'cors' });
+        if (res.ok) {
+          const blob = await res.blob();
+          blobCache.set(key, URL.createObjectURL(blob));
+          cachedCount++;
+          cacheLabel.textContent = cachedCount === order.length ? '⚡ 8/8 秒切就绪' : `⚡ 预热 ${cachedCount}/8`;
+        }
+      } catch (_) {}
+    }
+  }
+
+  // ===== 声音与循环开关 =====
+  function setSound(on) {
+    soundEnabled = on;
+    vidA.muted = !on;
+    vidB.muted = !on;
+    soundBtn.textContent = on ? '🔊 真实原声开' : '🔇 原声已静音';
+    soundBtn.classList.toggle('sound-on', on);
+  }
+  soundBtn.addEventListener('click', () => setSound(!soundEnabled));
+
+  loopBtn.addEventListener('click', () => {
+    forceLoop = !forceLoop;
+    loopBtn.textContent = forceLoop ? '🔁 单段无限循环' : '🔁 自动回待机';
+    loopBtn.classList.toggle('on', forceLoop);
+    activeSlot.loop = forceLoop || ACTIONS[currentAction].loop;
+    timerBadge.textContent = activeSlot.loop ? 'LOOP' : '8.0s';
+  });
+
+  // ===== 核心：双缓冲无闪烁 Crossfade 切换视频 =====
+  function triggerAction(key, unlockAudio = false, customSpeech = null) {
+    if (!ACTIONS[key]) return;
+    if (unlockAudio && !soundEnabled) setSound(true);
+
+    const cfg = ACTIONS[key];
+    const seq = ++switchSeq;
+    currentAction = key;
+
+    // 立即更新按钮与 HUD 反馈
+    actButtons.forEach(b => b.classList.toggle('active', b.dataset.act === key));
+    stateLabel.textContent = cfg.label;
+    catSpeech.innerHTML = `<strong>胖胖：</strong>${customSpeech || cfg.speech}`;
+    updateVitals(cfg.delta);
+
+    const shouldLoop = forceLoop || cfg.loop;
+    timerBadge.textContent = shouldLoop ? 'LOOP' : 'PLAYING';
+
+    const src = getVideoUrl(key);
+    standbySlot.pause();
+    standbySlot.muted = !soundEnabled;
+    standbySlot.loop = shouldLoop;
+    standbySlot.src = src;
+    standbySlot.currentTime = 0;
+
+    const doSwap = () => {
+      if (seq !== switchSeq) return;
+      const playPromise = standbySlot.play();
+      if (playPromise && playPromise.catch) {
+        playPromise.catch(() => {
+          // 如果浏览器拦截有声自动播，回退静音确保画面必播
+          standbySlot.muted = true;
+          standbySlot.play().catch(() => {});
+        });
+      }
+      standbySlot.classList.add('active');
+      activeSlot.classList.remove('active');
+      const prev = activeSlot;
+      activeSlot = standbySlot;
+      standbySlot = prev;
+      setTimeout(() => { if (seq === switchSeq) prev.pause(); }, 340);
+    };
+
+    if (standbySlot.readyState >= 2) {
+      doSwap();
+    } else {
+      standbySlot.addEventListener('canplay', doSwap, { once: true });
+      standbySlot.load();
+    }
+  }
+  window.triggerAction = triggerAction;
+
+  // 非循环动作播完后，丝滑自动回到待机呼吸态
+  [vidA, vidB].forEach(v => {
+    v.addEventListener('ended', () => {
+      if (v === activeSlot && !forceLoop && !ACTIONS[currentAction].loop) {
+        triggerAction('idle', false, '动作做完啦～回到木地板上乖乖等你下个指令！');
+      }
+    });
+    v.addEventListener('timeupdate', () => {
+      if (v === activeSlot && !v.loop && v.duration) {
+        const left = Math.max(0, v.duration - v.currentTime);
+        timerBadge.textContent = left.toFixed(1) + 's';
+      }
+    });
+  });
+
+  // 绑定 8 个动作按钮
+  actButtons.forEach(btn => {
+    btn.addEventListener('click', () => triggerAction(btn.dataset.act, true));
+  });
+
+  // ===== 真实视频舞台：按住滑动撸猫互动 =====
+  let isPetting = false;
+  let lastParticleTime = 0;
+  let petTriggerTimer = null;
+
+  function spawnPetFx(clientX, clientY) {
+    const rect = stage.getBoundingClientRect();
+    const x = clientX - rect.left;
+    const y = clientY - rect.top;
+
+    const r = document.createElement('div');
+    r.className = 'pet-ripple';
+    r.style.left = x + 'px';
+    r.style.top = y + 'px';
+    stage.appendChild(r);
+    setTimeout(() => r.remove(), 660);
+
+    const h = document.createElement('div');
+    h.className = 'float-heart';
+    h.textContent = ['🧡','✨','🐾','💛'][Math.floor(Math.random() * 4)];
+    h.style.left = x + 'px';
+    h.style.top = y + 'px';
+    stage.appendChild(h);
+    setTimeout(() => h.remove(), 1060);
+  }
+
+  stage.addEventListener('pointerdown', (e) => {
+    isPetting = true;
+    if (!soundEnabled) setSound(true);
+    vitals.pets++;
+    updateVitals({ mood: 2, bond: 1 });
+    spawnPetFx(e.clientX, e.clientY);
+    if (currentAction !== 'meow') {
+      petTriggerTimer = setTimeout(() => {
+        if (isPetting && currentAction !== 'meow') {
+          triggerAction('meow', true, '咕噜咕噜～揉得太舒服了，继续揉我大腮帮子别停！');
+        }
+      }, 280);
+    }
+  });
+
+  stage.addEventListener('pointermove', (e) => {
+    if (!isPetting) return;
+    const now = performance.now();
+    if (now - lastParticleTime > 170) {
+      lastParticleTime = now;
+      vitals.pets++;
+      updateVitals({ mood: 1, bond: 1 });
+      spawnPetFx(e.clientX, e.clientY);
+    }
+  });
+
+  const endPet = () => {
+    isPetting = false;
+    if (petTriggerTimer) { clearTimeout(petTriggerTimer); petTriggerTimer = null; }
+  };
+  window.addEventListener('pointerup', endPet);
+  window.addEventListener('pointercancel', endPet);
+
+  // ===== AI 胖胖对话栏（自然语言触发 100% 真实视频动作） =====
+  const chatForm = document.getElementById('chatForm');
+  const chatInput = document.getElementById('chatInput');
+
+  function handleUserMessage(raw) {
+    const text = raw.trim();
+    if (!text) return;
+    if (/喝水|水|渴/.test(text)) {
+      triggerAction('drink', true, '收到！这就俯身去陶瓷碗伸粉舌头咕嘟咕嘟喝水～');
+    } else if (/吃|饭|粮|冻干|饿|罐头|零食/.test(text)) {
+      triggerAction('eat', true, '开饭啦！！冻干和脆猫粮我来咯，咔嚓咔嚓！');
+    } else if (/走|散步|巡逻|动|跑|腿/.test(text)) {
+      triggerAction('walk', true, '迈开我的四条白短腿、翘起问号尾巴去客厅散步！');
+    } else if (/转|圈|屁股|尾巴|背/.test(text)) {
+      triggerAction('spin', true, '好嘞，原地 360° 转一圈给你看我的圆白屁股和问号卷尾！');
+    } else if (/厕|拉|屎|尿|砂|埋/.test(text)) {
+      triggerAction('toilet', true, '别偷看！我这就进豆腐猫砂盆办大事，完了给你演示认真刨砂！');
+    } else if (/睡|困|觉|晚安|躺|休/.test(text)) {
+      triggerAction('sleep', true, '真的有点困了…团成奶油橘毛球枕着白爪子睡一会儿…Zzz');
+    } else if (/喵|叫|撸|摸|乖|亲|可爱|胖/.test(text)) {
+      triggerAction('meow', true, '喵呜～～就知道你最喜欢我，快打开原声听我撒娇！');
+    } else if (/停|待机|坐|乖乖/.test(text)) {
+      triggerAction('idle', true, '好哒，端端正正坐好陪你～');
+    } else {
+      triggerAction('meow', true, `喵？你说“${text.slice(0, 16)}”？虽然本喵听不太懂人类话，但先对你撒个娇！`);
+    }
+  }
+
+  chatForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    handleUserMessage(chatInput.value);
+    chatInput.value = '';
+  });
+  document.querySelectorAll('.q-chip').forEach(c => {
+    c.addEventListener('click', () => handleUserMessage(c.dataset.msg));
+  });
+
+  // ===== 初始化首屏 0ms 播放 idle.mp4 并启动静默预缓存 =====
+  vidA.src = `${CDN}/idle.mp4`;
+  vidA.play().catch(() => {});
+  setTimeout(warmCache, 700);
+})();
+</script>
+</body>
+</html>
