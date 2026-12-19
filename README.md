@@ -29,9 +29,8 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
-<td width="33%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="132" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
-<td width="33%" align="center"><a href="https://punpunmaau.com/#album"><img width="138" src="./assets/punpun/punpun-1.jpg" alt="胖胖的日常"><br><b>去看胖胖的相册</b></a><br><sub>从桌边巡逻到下班打盹</sub></td>
+<td width="50%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
+<td width="50%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="132" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
 </tr>
 </table>
 
