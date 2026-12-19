@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>胖胖群岛 · punpunmaau 海上邮局</title>
+<meta name="description" content="开一艘小邮船，去胖胖群岛的五座小岛送信。在工坊和城堡之间收集邮戳，带走自己的航海明信片。">
+<link rel="canonical" href="https://punpunmaau.com/islands/">
+<meta property="og:title" content="胖胖群岛 · 一次海上邮差之旅"><meta property="og:image" content="https://punpunmaau.com/islands/coast.jpg">
+<link rel="stylesheet" href="post.css"><link rel="icon" href="post.svg">
+</head>
+<body>
+<main id="map" aria-label="胖胖群岛航海图">
+<div id="sea"></div>
+<div id="ports"></div>
+<div id="pin" hidden></div>
+<div id="welcome" role="status"><img src="post.svg" alt="" width="58" height="58"><b>胖胖群岛</b><small>正在把信件搬上船…</small></div>
+</main>
+<header>
+<a class="home pill" href="../" title="返回胖胖客厅" aria-label="返回胖胖客厅"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg><span>回客厅</span></a>
+<div class="mast"><img alt="" src="post.svg" width="52" height="52"><div><h1>胖胖群岛</h1><small>PUNPUN POST</small></div></div>
+<div class="tools">
+<button class="pill" id="mood" title="切换昼夜" aria-label="切换昼夜"><svg viewBox="0 0 24 24"><path d="M21 14A9.5 9.5 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z"/></svg></button>
+<button class="pill" id="zoom" title="切换跟船视角" aria-label="切换跟船视角"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></button>
+<button class="pill" id="help" title="玩法说明" aria-label="玩法说明">?</button>
+</div>
+</header>
+<footer>
+<button class="passport paper" id="log"><span><b>邮戳簿</b><em id="count">0 / 5</em></span><span id="marks"></span></button>
+<div id="travel">
+<div id="hint" role="status">点一座岛出发，或用方向键开船</div>
+<button id="guide" class="pill"><svg viewBox="0 0 24 24"><path d="M21 3 3 11l8 2 2 8Z"/></svg><span>自动领航</span></button></div>
+</footer>
+<dialog id="panel" class="paper" aria-labelledby="title">
+<div class="airmail"></div><button id="exit" class="pill" aria-label="关闭">×</button>
+<div class="copy"><small id="line"></small><h2 id="title"></h2><div id="inside"></div></div>
+</dialog>
+<noscript><div class="paper">请启用 JavaScript 驾驶邮船，或<a href="../#works">直接逛工坊</a>。</div></noscript>
+<script type="module" src="post.js"></script>
+</body></html>
