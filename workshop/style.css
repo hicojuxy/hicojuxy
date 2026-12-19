@@ -74,27 +74,12 @@ summary::-webkit-details-marker{display:none}
 .journal summary:hover .plus{background:var(--ginger);color:#212a20}
 .prose{max-width:800px;padding:0 26px 26px 64px}
 .prose p{font-size:15px;line-height:1.95;margin-bottom:14px}
-.film{display:grid;gap:20px;grid-template-columns:repeat(4,1fr);padding:14px 2px}
-.film .snap{padding:10px 10px 13px;box-shadow:var(--shadow-hard-sm);position:relative;transform:rotate(-1.6deg);background:var(--panel);border-radius:3px}
-.film .snap:before{content:"";position:absolute;top:-7px;height:22px;background:#d8ad78bb;width:35%;left:33%;transform:rotate(-4deg);border-inline:1px dashed #bd9062}
-.snap:nth-child(even){transform:rotate(1.4deg)}
-.snap:hover{transform:translateY(-5px);box-shadow:var(--shadow-hard)}
-.snap span{font:700 15px/1.4 var(--serif);display:block;padding-top:11px}
-.snap b{font:12px var(--mono);color:var(--terracotta);margin-right:10px}
-.snap img,#viewer img{display:block;width:100%;height:auto}
-#viewer{width:min(680px,94vw);margin:auto;border-radius:10px;padding:14px;max-height:94dvh;background:var(--panel);border:2px solid var(--ink);color:var(--ink);box-shadow:var(--shadow-hard-lg)}
-#viewer::backdrop{background:#0a160ec9}
-#viewer img{max-height:70dvh;object-fit:contain}
-#viewer div{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font:700 16px var(--serif)}
-#viewer button{font-size:19px;width:40px;height:40px;padding:0}
-#dismiss{position:absolute;right:20px;top:20px}
-body:has(#viewer[open]){overflow:hidden}
 @media(min-width:961px){.nav-links{gap:clamp(10px,1.24vw,18px)}}
 @media(max-width:960px){
 #menu-toggle{display:inline-block}
 #workshop-nav.show{display:grid;grid-template-columns:repeat(2,1fr);position:absolute;top:calc(100% + 12px);right:0;background:var(--panel);box-shadow:var(--shadow-hard-sm);border:1.5px solid var(--ink);border-radius:12px;padding:13px;gap:3px}
 #workshop-nav a{padding:8px 14px}
-.catalogue,.film{grid-template-columns:repeat(2,minmax(0,1fr))}
+.catalogue{grid-template-columns:repeat(2,minmax(0,1fr))}
 .station{grid-template-columns:1fr 1fr;gap:20px;padding:20px}
 .pad-row{gap:12px}
 }
@@ -121,11 +106,11 @@ body:has(#viewer[open]){overflow:hidden}
 .journal summary{padding:15px 14px;gap:10px}
 .journal h3{font-size:16px}
 .prose{padding:0 16px 20px}
-.film{gap:27px 12px}
-.film .snap{padding:6px}
-.snap span{font-size:13px}
-.snap b{display:none}
-#viewer div{font-size:14px}
+
+
+
+
+
 }
 @media(max-width:370px){
 .nav-actions a,#count{display:none}

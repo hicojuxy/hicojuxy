@@ -123,28 +123,12 @@ boardEl.addEventListener('pointerup',e=>{
  swipe=null;
  if(Math.max(Math.abs(dx),Math.abs(dy))>=16)move(Math.abs(dx)>Math.abs(dy)?dx<0?1:3:dy<0?0:2);
 });
-const viewer=$('#viewer');
+
 document.addEventListener('keydown',e=>{
- if(viewer.open||$('#drive').hidden||e.metaKey||e.altKey||e.ctrlKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+ if($('#drive').hidden||e.metaKey||e.altKey||e.ctrlKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
  const r=$('#floor').getBoundingClientRect();
  if(r.top<0||r.bottom>innerHeight)return;
  const dir={arrowup:0,w:0,arrowleft:1,a:1,arrowdown:2,s:2,arrowright:3,d:3}[e.key.toLowerCase()];
  if(dir!==undefined){e.preventDefault();move(dir)}
 });
-const prints=all('.snap');let photo=0;
-function showPhoto(idx){
- photo=(idx+prints.length)%prints.length;
- const b=prints[photo],im=b.querySelector('img'),large=viewer.querySelector('img');
- large.src=im.src;large.alt=im.alt;
- $('#caption').textContent=b.querySelector('span').lastChild.textContent+' · '+(photo+1)+' / '+prints.length;
- if(!viewer.open)viewer.showModal();
-}
-prints.forEach((b,i)=>b.onclick=()=>showPhoto(i));
-$('#previous').onclick=()=>showPhoto(photo-1);$('#forward').onclick=()=>showPhoto(photo+1);
-$('#dismiss').onclick=()=>viewer.close();
-viewer.onkeydown=e=>{if(e.key==='ArrowRight')showPhoto(photo+1);if(e.key==='ArrowLeft')showPhoto(photo-1)};
-viewer.onclick=e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close()}};
-let startX;
-viewer.addEventListener('touchstart',e=>{startX=e.touches[0].clientX},{passive:true});
-viewer.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>54)showPhoto(photo+(dx<0?1:-1))},{passive:true});
 })();
