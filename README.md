@@ -14,7 +14,7 @@
 
 你好，我是 **@hicojuxy**（站名 **punpunmaau / 胖胖猫**），一个喜欢跨界折腾的工科生与独立创作者。
 
-我喜欢跨越“纯写代码”和“纯做业务”的边界：
+我做过几类很不一样的项目。
 在硬件侧，我做过 **STM32 物联网桌面端联调**、**自研手机 App 无线遥控机器人**，也为身边亲友装过 **10+ 台整机**；
 在业务与数据侧，我在港股上市公司 **医脉通** 复盘过 **281.8 万阅读量 / 63 篇 1w+ 爆款** 的年度数据，也从 **0 到 1** 参与过视频号落地；
 在开源与海外内容侧，我独立开发的中英双语策略游戏 Mod 已获 **2,000+ 浏览、400+ 订阅**。
@@ -24,6 +24,18 @@
 🌐 [punpunmaau.com](https://punpunmaau.com) · 🐙 [GitHub @hicojuxy](https://github.com/hicojuxy) · 📧 [hicojuxy31@gmail.com](mailto:hicojuxy31@gmail.com)
 
 ---
+
+### 到工坊玩一会儿
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
+<td width="33%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="132" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
+<td width="33%" align="center"><a href="https://punpunmaau.com/#album"><img width="138" src="./assets/punpun/punpun-1.jpg" alt="胖胖的日常"><br><b>去看胖胖的相册</b></a><br><sub>从桌边巡逻到下班打盹</sub></td>
+</tr>
+</table>
+
+**工坊手记**　[胖胖的视频怎么切换](https://punpunmaau.com/#note-cat) · [一条温度读数的排查过程](https://punpunmaau.com/#note-sensor) · [给本地模型出道题](https://punpunmaau.com/#note-qwen) · [全部五篇 →](https://punpunmaau.com/#writing)
 
 ## ⭐ 代表作与实战经历
 
