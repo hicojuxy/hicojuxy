@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://punpunmaau.com">
-    <img src="./banner.svg?v=mods1000" alt="胖胖猫的数字小屋 — punpunmaau.com" width="100%" />
+    <img src="https://raw.githubusercontent.com/hicojuxy/hicojuxy/refs/heads/main/banner.svg" alt="胖胖猫的数字小屋 — punpunmaau.com" width="100%" />
   </a>
 </p>
 
