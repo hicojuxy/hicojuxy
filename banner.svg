@@ -58,7 +58,7 @@
     </g>
 
     <text x="0" y="136" fill="#5f675b" font-size="13.5" class="sans">
-      嵌入式与硬件折腾者 × 400+ 订阅双语 Mod 开发者 × AI 实践者
+      嵌入式与硬件折腾者 × 10 个双语 Mod 合计 1000+ 订阅 × AI 实践者
     </text>
     <text x="0" y="158" fill="#5f675b" font-size="13.5" class="sans">
       既能联调 STM32 写客户端，也能拆解百万级数据与本地大模型。
@@ -87,7 +87,7 @@
       </text>
       <text x="0" y="26">
         <tspan fill="#c0995b" font-weight="700">[CODE] </tspan>
-        <tspan fill="#f4f1e8">C / C++ / Qt / OpenCV / App / Mod (400+ subs)</tspan>
+        <tspan fill="#f4f1e8">C / C++ / Qt / OpenCV / App / 10 Mods (1000+ subs)</tspan>
       </text>
       <text x="0" y="52">
         <tspan fill="#e0896b" font-weight="700">[DATA] </tspan>

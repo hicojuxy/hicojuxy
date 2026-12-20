@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://punpunmaau.com">
-    <img src="./banner.svg" alt="胖胖猫的数字小屋 — punpunmaau.com" width="100%" />
+    <img src="./banner.svg?v=mods1000" alt="胖胖猫的数字小屋 — punpunmaau.com" width="100%" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 我做过几类很不一样的项目。
 在硬件侧，我做过 **STM32 物联网桌面端联调**、**自研手机 App 无线遥控机器人**，也为身边亲友装过 **10+ 台整机**；
 在业务与数据侧，我在港股上市公司 **医脉通** 复盘过 **281.8 万阅读量 / 63 篇 1w+ 爆款** 的年度数据，也从 **0 到 1** 参与过视频号落地；
-在开源与海外内容侧，我独立开发的中英双语策略游戏 Mod 已获 **2,000+ 浏览、400+ 订阅**。
+我独立开发并发布了 10 个中英双语策略游戏 Mod，合计获得 **2,000+ 次浏览、1000+ 订阅**。
 
 `HARDWARE` 懂底层硬件与电路 · `CODE` 能独立开发交付 · `DATA` 用数据验证假设 · `SHIP` 面向真实用户上线
 
@@ -47,7 +47,7 @@
 | :--- | :--- | :--- |
 | 📡 **物联网环境公众监督系统** | 天津软件科技实习：打通 **STM32 硬件 → 桌面客户端 → 后端存储** 全链路，实现环境数据实时采集与网格员巡检闭环 | ![Status](https://img.shields.io/badge/Internship-STM32%20%2B%20Desktop-151515?style=flat-square) |
 | 🤖 **自研 App 无线遥控机器人** | 从零独立完成机器人嵌入式控制逻辑（C）与系统联调，并自主设计开发**手机 App** 实现无线控制与交互 | ![Stack](https://img.shields.io/badge/Embedded-C%20%2B%20Mobile%20App-151515?style=flat-square) |
-| 🎮 **策略游戏双语 Mod（V3 / EU5）** | 为《维多利亚 3》《欧陆风云 5》开发中英双语 Mod，面向海外玩家持续迭代。[《1261：裂土黎明》更新公告](https://hicojuxy.github.io/1261-update-notes/) | ![Views](https://img.shields.io/badge/views-2000%2B-151515?style=flat-square) ![Subs](https://img.shields.io/badge/subs-400%2B-151515?style=flat-square) |
+| 🎮 **策略游戏双语 Mod（V3 / EU5）** | 为《维多利亚 3》《欧陆风云 5》开发中英双语 Mod，面向海外玩家持续迭代。[《1261：裂土黎明》更新公告](https://hicojuxy.github.io/1261-update-notes/) | ![Views](https://img.shields.io/badge/views-2000%2B-151515?style=flat-square) ![10 个 Mod 合计 1000+ 订阅](https://img.shields.io/badge/subs-1000%2B-151515?style=flat-square) |
 | 📊 **医脉通健康内容与数据运营** | 复盘 2024 年度 **281.8 万阅读 / 79% 推荐占比 / 63 篇 1w+ 爆款**，协助执行 **12.1 万元** 商业推文，0→1 推进视频号 | ![Data](https://img.shields.io/badge/Reads-2.818M-151515?style=flat-square) |
 | 👁️ **Qt GUI + OpenCV + Pangolin 3D** | 基于 C++ / CMake 多模块构建，集成 Qt 桌面交互、OpenCV 图像处理与 Pangolin 3D 轨迹可视化 | ![Stack](https://img.shields.io/badge/C%2B%2B-Qt%20%2B%20OpenCV-151515?style=flat-square) |
 | ⚡ **5G 软切片调度算法（华为命题）** | 在端口带宽、切片带宽与时延约束下设计并实现调度算法，优化切片间时延隔离并最大化满足约束的切片数量 | ![Comp](https://img.shields.io/badge/Competition-Huawei%205G-151515?style=flat-square) |
