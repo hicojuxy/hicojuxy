@@ -39,6 +39,8 @@
 </tr>
 </table>
 
+**[📟 乱码示波器 →](https://hicojuxy.github.io/garble-scope/)**　拖动波特率，看串口数据从哪一位开始变成乱码。[源代码](https://github.com/hicojuxy/garble-scope)
+
 **工坊手记**　[胖胖的视频怎么切换](https://punpunmaau.com/#note-cat) · [一条温度读数的排查过程](https://punpunmaau.com/#note-sensor) · [给本地模型出道题](https://punpunmaau.com/#note-qwen) · [全部五篇 →](https://punpunmaau.com/#writing)
 
 ## ⭐ 代表作与实战经历
