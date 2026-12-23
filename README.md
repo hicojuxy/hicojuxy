@@ -34,10 +34,13 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
-<td width="50%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="132" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
+<td width="34%" align="center"><a href="https://hicojuxy.github.io/punpun-merge/"><img width="138" src="./assets/punpun-merge.jpg" alt="合成大胖胖"><br><b>🐾 合成大胖胖</b></a><br><sub>Q 弹果冻物理，合出真猫胖胖</sub></td>
+<td width="33%" align="center"><a href="https://punpunmaau.com/#drive"><img width="138" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
+<td width="33%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="128" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
 </tr>
 </table>
+
+**[🍮 合成大胖胖（手机 / 电脑即点即玩） →](https://hicojuxy.github.io/punpun-merge/)**　自研果冻挤压物理与连击猫薄荷道具，从一颗芝士冻干合出巨无霸胖胖本尊。[源代码](https://github.com/hicojuxy/punpun-merge)
 
 **[📟 乱码示波器 →](https://hicojuxy.github.io/garble-scope/)**　拖动波特率，看串口数据从哪一位开始变成乱码。[源代码](https://github.com/hicojuxy/garble-scope)
 
