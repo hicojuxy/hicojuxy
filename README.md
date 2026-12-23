@@ -34,8 +34,8 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://hicojuxy.github.io/punpun-merge/"><img width="142" src="./assets/punpun-merge.jpg" alt="合成大胖胖"><br><b>🐾 合成大胖胖</b></a><br><sub>Q 弹果冻物理，从冻干合出真猫胖胖</sub></td>
-<td width="50%" align="center"><a href="https://hicojuxy.github.io/punpun-arcade/"><img width="142" src="./assets/punpun-arcade.jpg" alt="飞天与跑酷大胖胖"><br><b>🚁 飞天胖胖 & 🏃 胖胖跑酷</b></a><br><sub><a href="https://hicojuxy.github.io/punpun-arcade/?mode=flap">竹蜻蜓钻管</a> · <a href="https://hicojuxy.github.io/punpun-arcade/?mode=run">3D 三跑道滑铲</a></sub></td>
+<td width="50%" align="center"><a href="https://merge.punpunmaau.com/"><img width="142" src="./assets/punpun-merge.jpg" alt="合成大胖胖"><br><b>🐾 合成大胖胖</b></a><br><sub>Q 弹果冻物理，从冻干合出真猫胖胖</sub></td>
+<td width="50%" align="center"><a href="https://arcade.punpunmaau.com/"><img width="142" src="./assets/punpun-arcade.jpg" alt="飞天与跑酷大胖胖"><br><b>🚁 飞天胖胖 & 🏃 胖胖跑酷</b></a><br><sub><a href="https://arcade.punpunmaau.com/?mode=flap">竹蜻蜓钻管</a> · <a href="https://arcade.punpunmaau.com/?mode=run">3D 三跑道滑铲</a></sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
@@ -43,9 +43,9 @@
 </tr>
 </table>
 
-**[🚁 飞天大胖胖](https://hicojuxy.github.io/punpun-arcade/?mode=flap) · [🏃 胖胖大跑酷（手机 / 电脑双模式即玩） →](https://hicojuxy.github.io/punpun-arcade/?mode=run)**　上天顶竹蜻蜓钻猫抓板管道，落地踩鱼骨滑板 3D 三跑道变道跨栏与液化猫饼滑铲。[源代码](https://github.com/hicojuxy/punpun-arcade)
+**[🚁 飞天大胖胖](https://arcade.punpunmaau.com/?mode=flap) · [🏃 胖胖大跑酷（手机 / 电脑双模式即玩） →](https://arcade.punpunmaau.com/?mode=run)**　实拍真猫胖胖三维毛发模型 × 四档电影级海岛画质：海滨栈道慢跑随分提速、登顶叮叮车，或戴竹蜻蜓飞跃灯塔海湾。[源代码](https://github.com/hicojuxy/punpun-arcade)
 
-**[🍮 合成大胖胖（手机 / 电脑即点即玩） →](https://hicojuxy.github.io/punpun-merge/)**　自研果冻挤压物理与连击猫薄荷道具，从一颗芝士冻干合出巨无霸胖胖本尊。[源代码](https://github.com/hicojuxy/punpun-merge)
+**[🍮 合成大胖胖（手机 / 电脑即点即玩） →](https://merge.punpunmaau.com/)**　自研果冻挤压物理与连击猫薄荷道具，从一颗芝士冻干合出巨无霸胖胖本尊。[源代码](https://github.com/hicojuxy/punpun-merge)
 
 **[🐱 胖胖点灯 →](https://hicojuxy.github.io/punpun-lighthouse/)**　扮演胖胖猫的 3D 冒险游戏：吃胖了力气大，瘦下来跳得高，找回五罐月光罐头，点亮灯塔。[源代码](https://github.com/hicojuxy/punpun-lighthouse)
 
