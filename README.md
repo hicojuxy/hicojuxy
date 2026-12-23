@@ -34,11 +34,16 @@
 
 <table>
 <tr>
-<td width="34%" align="center"><a href="https://hicojuxy.github.io/punpun-merge/"><img width="138" src="./assets/punpun-merge.jpg" alt="合成大胖胖"><br><b>🐾 合成大胖胖</b></a><br><sub>Q 弹果冻物理，合出真猫胖胖</sub></td>
-<td width="33%" align="center"><a href="https://punpunmaau.com/#drive"><img width="138" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
-<td width="33%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="128" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
+<td width="50%" align="center"><a href="https://hicojuxy.github.io/punpun-merge/"><img width="142" src="./assets/punpun-merge.jpg" alt="合成大胖胖"><br><b>🐾 合成大胖胖</b></a><br><sub>Q 弹果冻物理，从冻干合出真猫胖胖</sub></td>
+<td width="50%" align="center"><a href="https://hicojuxy.github.io/punpun-arcade/"><img width="142" src="./assets/punpun-arcade.jpg" alt="飞天与跑酷大胖胖"><br><b>🚁 飞天胖胖 & 🏃 胖胖跑酷</b></a><br><sub><a href="https://hicojuxy.github.io/punpun-arcade/?mode=flap">竹蜻蜓钻管</a> · <a href="https://hicojuxy.github.io/punpun-arcade/?mode=run">3D 三跑道滑铲</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
+<td width="50%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="132" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
 </tr>
 </table>
+
+**[🚁 飞天大胖胖](https://hicojuxy.github.io/punpun-arcade/?mode=flap) · [🏃 胖胖大跑酷（手机 / 电脑双模式即玩） →](https://hicojuxy.github.io/punpun-arcade/?mode=run)**　上天顶竹蜻蜓钻猫抓板管道，落地踩鱼骨滑板 3D 三跑道变道跨栏与液化猫饼滑铲。[源代码](https://github.com/hicojuxy/punpun-arcade)
 
 **[🍮 合成大胖胖（手机 / 电脑即点即玩） →](https://hicojuxy.github.io/punpun-merge/)**　自研果冻挤压物理与连击猫薄荷道具，从一颗芝士冻干合出巨无霸胖胖本尊。[源代码](https://github.com/hicojuxy/punpun-merge)
 
