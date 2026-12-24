@@ -47,7 +47,7 @@
 
 **[🍮 合成大胖胖（手机 / 电脑即点即玩） →](https://merge.punpunmaau.com/)**　自研果冻挤压物理与连击猫薄荷道具，从一颗芝士冻干合出巨无霸胖胖本尊。[源代码](https://github.com/hicojuxy/punpun-merge)
 
-**[🐱 胖胖点灯 →](https://hicojuxy.github.io/punpun-lighthouse/)**　扮演胖胖猫的 3D 冒险游戏：吃胖了力气大，瘦下来跳得高，找回五罐月光罐头，点亮灯塔。[源代码](https://github.com/hicojuxy/punpun-lighthouse)
+**[🐱 胖胖点灯 →](https://punpun.punpunmaau.com/)**　扮演胖胖猫的 3D 冒险游戏：吃胖了力气大，瘦下来跳得高，找回五罐月光罐头，点亮灯塔。[源代码](https://github.com/hicojuxy/punpun-lighthouse)
 
 **[📟 乱码示波器 →](https://hicojuxy.github.io/garble-scope/)**　拖动波特率，看串口数据从哪一位开始变成乱码。[源代码](https://github.com/hicojuxy/garble-scope)
 
