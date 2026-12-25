@@ -1,86 +1,61 @@
-<p align="center">
-  <a href="https://punpunmaau.com">
-    <img src="https://raw.githubusercontent.com/hicojuxy/hicojuxy/refs/heads/main/banner.svg" alt="胖胖猫的数字小屋 — punpunmaau.com" width="100%" />
-  </a>
-</p>
+<a href="https://punpunmaau.com/"><img src="./assets/window.jpg" width="100%" alt="胖胖在家 · punpunmaau 的独立游戏、AI 应用与硬件实验"></a>
 
 <p align="center">
-  <a href="https://punpunmaau.com/#stage">🐾 胖胖客厅</a> · <a href="https://punpunmaau.com/#about">关于工坊</a> · <a href="https://punpunmaau.com/#works">造物记录</a> · <a href="https://punpunmaau.com/#contact">联系</a>
+<a href="https://punpunmaau.com/">摸摸胖胖</a>　·　<a href="https://punpunmaau.com/#seven">七丘来信</a>　·　<a href="https://punpunmaau.com/#works">作品工坊</a>　·　<a href="https://punpunmaau.com/#writing">开发手记</a>　·　<a href="https://punpunmaau.com/islands/">开船寄明信片</a>
 </p>
 
----
+我是 **@hicojuxy**，电子信息出身，喜欢做游戏、小工具和硬件实验。家里那只尾巴常卷成问号的英短叫胖胖。它在[窗边](https://punpunmaau.com/)晒太阳，也在我做的游戏里跑酷、出海和点灯。
 
-## 👋 把硬件、代码与数据做成真正能落地的东西
+## 七丘来信 · 君士坦丁堡 1178
 
-你好，我是 **@hicojuxy**（站名 **punpunmaau / 胖胖猫**），一个喜欢跨界折腾的工科生与独立创作者。
+<a href="https://punpunmaau.com/#seven"><img src="./assets/west-court.jpg" width="100%" alt="七丘来信的 UE 5.9 场景样板，圣索菲亚西庭与喷泉"></a>
 
-我做过几类很不一样的项目。
-在硬件侧，我做过 **STM32 物联网桌面端联调**、**自研手机 App 无线遥控机器人**，也为身边亲友装过 **10+ 台整机**；
-在业务与数据侧，我在港股上市公司 **医脉通** 复盘过 **281.8 万阅读量 / 63 篇 1w+ 爆款** 的年度数据，也从 **0 到 1** 参与过视频号落地；
-我独立开发并发布了 10 个中英双语策略游戏 Mod，合计获得 **4000+ 次浏览、1000+ 订阅**。
+医院账上写着「足额」，码头的理货人却看见小麦上了两辆车。你要在城里查清赈济粮的去向，最后决定把证据交给谁。
 
-`HARDWARE` 懂底层硬件与电路 · `CODE` 能独立开发交付 · `DATA` 用数据验证假设 · `SHIP` 面向真实用户上线
+- **一座可以走进去的城。** 步行、骑马、驾驶帆船，在 22 处地点走访 21 名角色。三种结局会改变之后的旅程。
+- **同一份游戏，两种窗口。** 用 Three.js 和 WebGL 2 搭建城市。Windows 版通过 WebView2 加载离线游戏，Mac 版用 Swift 和 WebKit 封装。用 Playwright 检查 72 组通行条件与 13 条任务路线。
+- **另一间渲染实验室。** 单独用 UE 5.9 制作西庭演示。为排查画质档位切换失效的问题，逐项核对了 TSR、DLSS 和 XeSS 的 15 组内部分辨率。
 
-🌐 [punpunmaau.com](https://punpunmaau.com) · 🐙 [GitHub @hicojuxy](https://github.com/hicojuxy) · 📧 [hicojuxy31@gmail.com](mailto:hicojuxy31@gmail.com)
+[三张场景图](https://punpunmaau.com/#seven)　·　[任务路线怎么测](https://punpunmaau.com/#note-seven)　·　[公开的 UE 西庭场景工程](https://github.com/hicojuxy/constantinople-1178-west-court)
 
----
-
-### 到工坊玩一会儿
-
-<a href="https://punpunmaau.com/islands/"><img src="./assets/punpun-post.jpg" alt="从灯塔邮局到猫爪湾，驾驶胖胖号邮船探索五座岛" width="100%"></a>
-
-**[⛵ 开船去胖胖群岛 →](https://punpunmaau.com/islands/)**　五封信，五座岛。点岛名自动靠岸，或用方向键自己开船。集齐邮戳，就能带走一张盖着当天日期的航海明信片。
-
+## 浏览器里玩一局
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://merge.punpunmaau.com/"><img width="142" src="./assets/punpun-merge.jpg" alt="合成大胖胖"><br><b>🐾 合成大胖胖</b></a><br><sub>Q 弹果冻物理，从冻干合出真猫胖胖</sub></td>
-<td width="50%" align="center"><a href="https://arcade.punpunmaau.com/"><img width="142" src="./assets/punpun-arcade.jpg" alt="飞天与跑酷大胖胖"><br><b>🚁 飞天胖胖 & 🏃 胖胖跑酷</b></a><br><sub><a href="https://arcade.punpunmaau.com/?mode=flap">竹蜻蜓钻管</a> · <a href="https://arcade.punpunmaau.com/?mode=run">3D 三跑道滑铲</a></sub></td>
+<td width="50%" valign="top"><a href="https://punpun.punpunmaau.com/"><img width="100%" src="./assets/lighthouse.jpg" alt="胖胖点灯，张开桌布飞向远海"></a><br><b><a href="https://punpun.punpunmaau.com/">胖胖点灯</a></b><br>吃胖了能压下石板，瘦下来跳得更高。用这两种本领点亮十座灯塔。<br><a href="https://github.com/hicojuxy/punpun-lighthouse">联机竞速与关卡源码</a></td>
+<td width="50%" valign="top"><a href="https://punpunmaau.com/islands/"><img width="100%" src="./assets/punpun-post.jpg" alt="胖胖群岛的五座小岛"></a><br><b><a href="https://punpunmaau.com/islands/">胖胖群岛 · 海上邮局</a></b><br>开船送出五封信。每靠岸一次，明信片上就多一枚邮戳。<br><a href="https://punpunmaau.com/#note-cat">胖胖的尾巴怎么动</a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://punpunmaau.com/#drive"><img width="142" src="./assets/robot.webp" alt="给胖胖送冻干"><br><b>开小车送冻干</b></a><br><sub>躲开纸箱，挑战三张地图</sub></td>
-<td width="50%" align="center"><a href="https://punpunmaau.com/#treaty"><img width="132" src="./assets/rome.webp" alt="帝都和约"><br><b>试签帝都和约</b></a><br><sub>分数够了，城就归你吗？</sub></td>
+<td valign="top"><a href="https://arcade.punpunmaau.com/"><img width="118" align="right" src="./assets/punpun-arcade.jpg" alt="胖胖飞行"></a><b>海滨跑酷与晴空飞跃</b><br><a href="https://arcade.punpunmaau.com/?mode=run">换道跑酷</a>，或戴上竹蜻蜓<a href="https://arcade.punpunmaau.com/?mode=flap">钻过航标</a>。<br><a href="https://github.com/hicojuxy/punpun-arcade">双模式源码</a></td>
+<td valign="top"><a href="https://merge.punpunmaau.com/"><img width="118" align="right" src="./assets/punpun-merge.jpg" alt="罐子里的胖胖"></a><b><a href="https://merge.punpunmaau.com/">合成大胖胖</a></b><br>从一颗冻干开始，试试果冻碰撞与十一阶连锁合成。<br><a href="https://github.com/hicojuxy/punpun-merge">物理与交互源码</a></td>
 </tr>
 </table>
 
-**[🚁 飞天大胖胖](https://arcade.punpunmaau.com/?mode=flap) · [🏃 胖胖大跑酷（手机 / 电脑双模式即玩） →](https://arcade.punpunmaau.com/?mode=run)**　实拍真猫胖胖三维毛发模型 × 四档电影级海岛画质：海滨栈道慢跑随分提速、登顶叮叮车，或戴竹蜻蜓飞跃灯塔海湾。[源代码](https://github.com/hicojuxy/punpun-arcade)
+**Steam 创意工坊**　为《欧陆风云 5》和《维多利亚 3》制作了 **11 款多语种模组**，共 7,280 次浏览、2,036 次累计订阅。代表作《1261：裂土黎明》把开局提前到 1261 年，重新设计了 19 个历史局势。
 
-**[🍮 合成大胖胖（手机 / 电脑即点即玩） →](https://merge.punpunmaau.com/)**　自研果冻挤压物理与连击猫薄荷道具，从一颗芝士冻干合出巨无霸胖胖本尊。[源代码](https://github.com/hicojuxy/punpun-merge)
+[查看版本与更新说明](https://hicojuxy.github.io/eu5-1261-releases/)　·　[试着签一份帝都和约](https://punpunmaau.com/#treaty)
 
-**[🐱 胖胖点灯 →](https://punpun.punpunmaau.com/)**　扮演胖胖猫的 3D 冒险游戏：吃胖了力气大，瘦下来跳得高，找回五罐月光罐头，点亮灯塔。[源代码](https://github.com/hicojuxy/punpun-lighthouse)
+## AI 工具和公开实验
 
-**[📟 乱码示波器 →](https://hicojuxy.github.io/garble-scope/)**　拖动波特率，看串口数据从哪一位开始变成乱码。[源代码](https://github.com/hicojuxy/garble-scope)
+我给自己的游戏写了很多更新日志。玩家只想知道旧存档能不能用，翻完整篇公告却经常找不到答案。这是我做 PatchLens 的起点。
 
-**工坊手记**　[胖胖的视频怎么切换](https://punpunmaau.com/#note-cat) · [一条温度读数的排查过程](https://punpunmaau.com/#note-sensor) · [给本地模型出道题](https://punpunmaau.com/#note-qwen) · [全部五篇 →](https://punpunmaau.com/#writing)
+| 项目 | 我做了什么 | 可以直接看 |
+|---|---|---|
+| [PatchLens](https://github.com/hicojuxy/patchlens) | 在浏览器里结合 BM25 和 BGE 检索版本原文。54 道自建回归题中，14 道资料外问题的误答从 8 道降到 1 道，有答案问题的首条段落命中从 38/40 变为 36/40。 | [试问](https://hicojuxy.github.io/patchlens/) · [错例分析](https://hicojuxy.github.io/patchlens/blog.html) |
+| [阿团 Atuan](https://github.com/hicojuxy/atuan) | 从 Git、文档和笔记整理有出处的工作复盘。白名单工具负责读取，待办变更逐项确认后才会写入。 | [工具权限与事务设计](https://github.com/hicojuxy/atuan/blob/main/docs/design.md) |
+| [胖胖 AI](https://github.com/hicojuxy/punpun-ai) | 桌面端加载本地模型，接入 llama.cpp、Ollama 与 LM Studio。把首次请求和预热后的耗时分开记录。 | [下载](https://github.com/hicojuxy/punpun-ai/releases) · [实测](https://github.com/hicojuxy/punpun-ai/blob/main/docs/measurements.md) |
+| [Local Inference Lab](https://github.com/hicojuxy/local-inference-lab) | 在 16 GB 显卡上对照 40 组文本推理与 13 组 SDXL 生图配置。每组预热后计时三次。 | [交互报告和样图](https://hicojuxy.github.io/local-inference-lab/) |
+| [TriArc](https://github.com/hicojuxy/TriArc) | 按显存预算分配 GGUF 专家层。在单张 RTX 5070 Ti 上，自动分配比常规方案少用 162 MiB 模型缓冲区，解码速度接近。 | [实验条件与限制](https://github.com/hicojuxy/TriArc/blob/main/EXPERIMENTS.md) |
 
-## ⭐ 代表作与实战经历
+## 从桌上的硬件开始
 
-| Project | 它解决什么 / 核心成果 | Live Proof |
-| :--- | :--- | :--- |
-| 📡 **物联网环境公众监督系统** | 天津软件科技实习：打通 **STM32 硬件 → 桌面客户端 → 后端存储** 全链路，实现环境数据实时采集与网格员巡检闭环 | ![Status](https://img.shields.io/badge/Internship-STM32%20%2B%20Desktop-151515?style=flat-square) |
-| 🤖 **自研 App 无线遥控机器人** | 从零独立完成机器人嵌入式控制逻辑（C）与系统联调，并自主设计开发**手机 App** 实现无线控制与交互 | ![Stack](https://img.shields.io/badge/Embedded-C%20%2B%20Mobile%20App-151515?style=flat-square) |
-| 🎮 **策略游戏双语 Mod（V3 / EU5）** | 为《维多利亚 3》《欧陆风云 5》开发中英双语 Mod，面向海外玩家持续迭代。[《1261：裂土黎明》更新公告](https://hicojuxy.github.io/1261-update-notes/) | ![10 个 Mod 合计 4000+ 次浏览](https://img.shields.io/badge/views-4000%2B-151515?style=flat-square) ![10 个 Mod 合计 1000+ 订阅](https://img.shields.io/badge/subs-1000%2B-151515?style=flat-square) |
-| 📊 **医脉通健康内容与数据运营** | 复盘 2024 年度 **281.8 万阅读 / 79% 推荐占比 / 63 篇 1w+ 爆款**，协助执行 **12.1 万元** 商业推文，0→1 推进视频号 | ![Data](https://img.shields.io/badge/Reads-2.818M-151515?style=flat-square) |
-| 👁️ **Qt GUI + OpenCV + Pangolin 3D** | 基于 C++ / CMake 多模块构建，集成 Qt 桌面交互、OpenCV 图像处理与 Pangolin 3D 轨迹可视化 | ![Stack](https://img.shields.io/badge/C%2B%2B-Qt%20%2B%20OpenCV-151515?style=flat-square) |
-| ⚡ **5G 软切片调度算法（华为命题）** | 在端口带宽、切片带宽与时延约束下设计并实现调度算法，优化切片间时延隔离并最大化满足约束的切片数量 | ![Comp](https://img.shields.io/badge/Competition-Huawei%205G-151515?style=flat-square) |
+<table><tr>
+<td width="44%"><a href="https://hicojuxy.github.io/garble-scope/"><img src="./assets/scope.jpg" width="100%" alt="乱码示波器中的发送波形与接收采样点"></a></td>
+<td><b><a href="https://hicojuxy.github.io/garble-scope/">乱码示波器</a></b><br>把接收端的时钟调慢 6%，看看采样点从哪一位开始滑到隔壁。再切换字符编码，比较两种乱码。<br><a href="https://github.com/hicojuxy/garble-scope">查看源码</a></td>
+</tr></table>
 
----
+- **设备与应用。** 用 Android App 遥控机器人，写过嵌入式 C 控制程序。我把发令与移动过程做成了[送冻干小游戏](https://punpunmaau.com/#drive)。也在做 [Apple Watch 离线复习原型](https://punpunmaau.com/#note-watch)。
+- **实习与数据。** 在东软教育科技集团参与 STM32 环境巡检桌面端开发。在医脉通用 Power Query 和数据透视表复盘公众号 2024 年的 281.8 万次阅读，分析 63 篇阅读过万的文章。
+- **装机与调试。** 给自己和亲友选配、装调过 10 余台电脑。遇到软硬件联调问题，我会从[同一条采样记录](https://punpunmaau.com/#note-sensor)开始查起。
 
-## 🎯 我的核心优势
-
-- **软硬件协同 × 动手交付**：电子信息专业前 20%，熟悉 FPGA、嵌入式系统、STM32、C/C++ 与 Qt，亲手为亲友选配组装 **10 余台** PC，既懂底层原理也能定位排查硬件故障。
-- **数据敏感 × 业务复盘**：精通 **Excel（数据透视表、Power Query）**，在上市公司真实业务中完成过百万级阅读数据清洗、竞品对比分析与分发策略优化。
-- **AI 重度实践者**：在 **DeepSeek 发布初期** 担任校园 AI 研讨会小组长，带领同学做 Prompt 工程与效率实践；曾在本地部署并微调 **Qwen 开源大模型**，日常高频使用 AI Agent 与 AIGC 工具。
-- **跨文化沟通 × 主动担当**：多次出国（含赴美），雅思 **6.0** / CET-4，具备双语产品发布与海外用户沟通经验；团队缺思路时主动拆解方案并推进落地。
-
----
-
-## 🛠️ 技术与工具栈
-
-`FPGA` · `STM32` · `Embedded C` · `C++` · `Java` · `Qt / GUI` · `OpenCV` · `CMake` · `Excel (PivotTables / Power Query)` · `CMS` · `LLM / AI Agent` · `Local Qwen Fine-tuning`
-
----
-
-<p align="center">
-  <code>HARDWARE · CODE · DATA · SHIP — BUILD REAL THINGS</code>
-</p>
+[回到窗边](https://punpunmaau.com/)　·　[实拍客厅](https://punpunmaau.com/live)　·　[全部开发手记](https://punpunmaau.com/#writing)　·　[邮件联系](mailto:hicojuxy31@gmail.com)
