@@ -1,4 +1,4 @@
-<a href="https://punpunmaau.com/"><img src="./assets/window.jpg" width="100%" alt="胖胖在家 · punpunmaau 的独立游戏、AI 应用与硬件实验"></a>
+<a href="https://punpunmaau.com/"><img src="https://raw.githubusercontent.com/hicojuxy/hicojuxy/7b0ce7bbc3a89edf49c0862eb625a00e6aead60e/assets/window.jpg" width="100%" alt="胖胖在家 · punpunmaau 的独立游戏、AI 应用与硬件实验"></a>
 
 <p align="center">
 <a href="https://punpunmaau.com/">摸摸胖胖</a>　·　<a href="https://punpunmaau.com/#seven">七丘来信</a>　·　<a href="https://punpunmaau.com/#works">作品工坊</a>　·　<a href="https://punpunmaau.com/#writing">开发手记</a>　·　<a href="https://punpunmaau.com/islands/">开船寄明信片</a>
