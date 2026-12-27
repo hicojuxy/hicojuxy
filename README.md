@@ -4,7 +4,7 @@
 <a href="https://punpunmaau.com/">摸摸胖胖</a>　·　<a href="https://punpunmaau.com/#seven">七丘来信</a>　·　<a href="https://punpunmaau.com/#works">作品工坊</a>　·　<a href="https://punpunmaau.com/#writing">开发手记</a>　·　<a href="https://punpunmaau.com/islands/">开船寄明信片</a>
 </p>
 
-我是 **@hicojuxy**，电子信息出身，喜欢做游戏、小工具和硬件实验。家里那只尾巴常卷成问号的英短叫胖胖。它在[窗边](https://punpunmaau.com/)晒太阳，也在我做的游戏里跑酷、出海和点灯。
+我是 **@hicojuxy**，电子信息出身，喜欢做游戏、小工具和硬件实验。家里那只尾巴常卷成问号的英短乳白叫胖胖。它在[窗边](https://punpunmaau.com/)晒太阳，也在我做的游戏里跑酷、出海和点灯。
 
 ## 七丘来信 · 君士坦丁堡 1178
 
@@ -33,13 +33,13 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#blocks"><img width="100%" src="./assets/minis-blocks.png" alt="俄罗斯胖胖块"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#blocks">俄罗斯胖胖块</a></b><br>转动长条猫，凑满一行就能消掉。</td>
-<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#slice"><img width="100%" src="./assets/minis-slice.png" alt="胖胖切西瓜"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#slice">胖胖切西瓜</a></b><br>一刀多切，别碰到跳出来的胖胖。</td>
-<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#mines"><img width="100%" src="./assets/minis-mines.png" alt="胖胖扫雷"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#mines">胖胖扫雷</a></b><br>顺着数字找出躲在被窝里的胖胖。</td>
+<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#blocks"><img width="100%" src="./assets/minis-blocks.png" alt="俄罗斯胖胖块"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#blocks">俄罗斯胖胖块</a></b><br>转动长条猫，凑满一行就能消掉。<br><a href="https://punpun-minis.arisenpin512.chatgpt.site/#blocks">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#slice"><img width="100%" src="./assets/minis-slice.png" alt="胖胖切西瓜"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#slice">胖胖切西瓜</a></b><br>一刀多切，别碰到跳出来的胖胖。<br><a href="https://punpun-minis.arisenpin512.chatgpt.site/#slice">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#mines"><img width="100%" src="./assets/minis-mines.png" alt="胖胖扫雷"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#mines">胖胖扫雷</a></b><br>顺着数字找出躲在被窝里的胖胖。<br><a href="https://punpun-minis.arisenpin512.chatgpt.site/#mines">备用入口</a></td>
 </tr>
 </table>
 
-[胖胖小游戏合集与贴纸册](https://hicojuxy.github.io/punpun-minis/)　·　[三款游戏的源码](https://github.com/hicojuxy/punpun-minis)
+[胖胖小游戏合集与贴纸册](https://hicojuxy.github.io/punpun-minis/)　·　[备用站](https://punpun-minis.arisenpin512.chatgpt.site/)　·　[三款游戏的源码](https://github.com/hicojuxy/punpun-minis)
 
 **Steam 创意工坊**　为《欧陆风云 5》和《维多利亚 3》制作了 **11 款多语种模组**，共 7,280 次浏览、2,036 次累计订阅。代表作《1261：裂土黎明》把开局提前到 1261 年，重新设计了 19 个历史局势。
 
