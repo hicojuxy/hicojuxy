@@ -31,6 +31,16 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#blocks"><img width="100%" src="./assets/minis-blocks.png" alt="俄罗斯胖胖块"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#blocks">俄罗斯胖胖块</a></b><br>转动长条猫，凑满一行就能消掉。</td>
+<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#slice"><img width="100%" src="./assets/minis-slice.png" alt="胖胖切西瓜"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#slice">胖胖切西瓜</a></b><br>一刀多切，别碰到跳出来的胖胖。</td>
+<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#mines"><img width="100%" src="./assets/minis-mines.png" alt="胖胖扫雷"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#mines">胖胖扫雷</a></b><br>顺着数字找出躲在被窝里的胖胖。</td>
+</tr>
+</table>
+
+[胖胖小游戏合集与贴纸册](https://hicojuxy.github.io/punpun-minis/)　·　[三款游戏的源码](https://github.com/hicojuxy/punpun-minis)
+
 **Steam 创意工坊**　为《欧陆风云 5》和《维多利亚 3》制作了 **11 款多语种模组**，共 7,280 次浏览、2,036 次累计订阅。代表作《1261：裂土黎明》把开局提前到 1261 年，重新设计了 19 个历史局势。
 
 [查看版本与更新说明](https://hicojuxy.github.io/eu5-1261-releases/)　·　[试着签一份帝都和约](https://punpunmaau.com/#treaty)
