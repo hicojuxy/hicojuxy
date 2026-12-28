@@ -6,6 +6,8 @@
 
 我是 **@hicojuxy**，电子信息出身，喜欢做游戏、小工具和硬件实验。家里那只尾巴常卷成问号的英短乳白叫胖胖。它在[窗边](https://punpunmaau.com/)晒太阳，也在我做的游戏里跑酷、出海和点灯。
 
+**设计手记**　[历史战局、体重解谜与城市调查](https://github.com/hicojuxy/hicojuxy/blob/main/notes/game-design.md)　·　[版本问答与 AI 待办确认](https://github.com/hicojuxy/hicojuxy/blob/main/notes/product-decisions.md)
+
 ## 七丘来信 · 君士坦丁堡 1178
 
 <a href="https://punpunmaau.com/#seven"><img src="./assets/west-court.jpg" width="100%" alt="七丘来信的 UE 5.9 场景样板，圣索菲亚西庭与喷泉"></a>
@@ -22,7 +24,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://punpun.punpunmaau.com/"><img width="100%" src="./assets/lighthouse.jpg" alt="胖胖点灯，张开桌布飞向远海"></a><br><b><a href="https://punpun.punpunmaau.com/">胖胖点灯</a></b><br>吃胖了能压下石板，瘦下来跳得更高。用这两种本领点亮十座灯塔。<br><a href="https://github.com/hicojuxy/punpun-lighthouse">联机竞速与关卡源码</a></td>
+<td width="50%" valign="top"><a href="https://punpun.punpunmaau.com/"><img width="100%" src="./assets/lighthouse.jpg" alt="胖胖历险记，张开桌布飞向远海"></a><br><b><a href="https://punpun.punpunmaau.com/">胖胖点灯</a></b><br>变换体重闯过海岛机关，到潮眠谷划船钓鱼，或在<a href="https://punpun.punpunmaau.com/#night">星灯夜航</a>挑战三条航线。<br><a href="https://github.com/hicojuxy/punpun-lighthouse">联机竞速与关卡源码</a></td>
 <td width="50%" valign="top"><a href="https://punpunmaau.com/islands/"><img width="100%" src="./assets/punpun-post.jpg" alt="胖胖群岛的五座小岛"></a><br><b><a href="https://punpunmaau.com/islands/">胖胖群岛 · 海上邮局</a></b><br>开船送出五封信。每靠岸一次，明信片上就多一枚邮戳。<br><a href="https://punpunmaau.com/#note-cat">胖胖的尾巴怎么动</a></td>
 </tr>
 <tr>
