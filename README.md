@@ -35,13 +35,30 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#blocks"><img width="100%" src="./assets/minis-blocks.png" alt="俄罗斯胖胖块"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#blocks">俄罗斯胖胖块</a></b><br>转动长条猫，凑满一行就能消掉。<br><a href="https://punpun-minis.arisenpin512.chatgpt.site/#blocks">备用入口</a></td>
-<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#slice"><img width="100%" src="./assets/minis-slice.png" alt="胖胖切西瓜"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#slice">胖胖切西瓜</a></b><br>一刀多切，别碰到跳出来的胖胖。<br><a href="https://punpun-minis.arisenpin512.chatgpt.site/#slice">备用入口</a></td>
-<td width="33%" valign="top"><a href="https://hicojuxy.github.io/punpun-minis/#mines"><img width="100%" src="./assets/minis-mines.png" alt="胖胖扫雷"></a><br><b><a href="https://hicojuxy.github.io/punpun-minis/#mines">胖胖扫雷</a></b><br>顺着数字找出躲在被窝里的胖胖。<br><a href="https://punpun-minis.arisenpin512.chatgpt.site/#mines">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#blocks"><img width="100%" src="./assets/minis-blocks.png" alt="俄罗斯胖胖块"></a><br><b><a href="https://punpunmaau.com/minis/#blocks">俄罗斯胖胖块</a></b><br>转动长条猫，凑满一行就能消掉。<br><a href="https://hicojuxy.github.io/punpun-minis/#blocks">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#slice"><img width="100%" src="./assets/minis-slice.png" alt="胖胖切西瓜"></a><br><b><a href="https://punpunmaau.com/minis/#slice">胖胖切西瓜</a></b><br>一刀多切，别碰到跳出来的胖胖。<br><a href="https://hicojuxy.github.io/punpun-minis/#slice">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#mines"><img width="100%" src="./assets/minis-mines.png" alt="胖胖扫雷"></a><br><b><a href="https://punpunmaau.com/minis/#mines">胖胖扫雷</a></b><br>顺着数字找出躲在被窝里的胖胖。<br><a href="https://hicojuxy.github.io/punpun-minis/#mines">备用入口</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#snake"><img width="100%" src="./assets/minis-snake.png" alt="贪吃长胖胖"></a><br><b><a href="https://punpunmaau.com/minis/#snake">贪吃长胖胖</a></b><br>闻着小鱼干越吃越长，别咬到自己的尾巴。<br><a href="https://hicojuxy.github.io/punpun-minis/#snake">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#merge2048"><img width="100%" src="./assets/minis-merge2048.png" alt="2048 揣手胖"></a><br><b><a href="https://punpunmaau.com/minis/#merge2048">2048 揣手胖</a></b><br>滑块并拢，从鱼干一路合出 2048 大胖胖。<br><a href="https://hicojuxy.github.io/punpun-minis/#merge2048">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#brick"><img width="100%" src="./assets/minis-brick.png" alt="胖胖打砖块"></a><br><b><a href="https://punpunmaau.com/minis/#brick">胖胖打砖块</a></b><br>拿软肚皮弹起毛线球，撞开货架纸箱与罐头。<br><a href="https://hicojuxy.github.io/punpun-minis/#brick">备用入口</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#sokoban"><img width="100%" src="./assets/minis-sokoban.png" alt="胖胖推纸箱"></a><br><b><a href="https://punpunmaau.com/minis/#sokoban">胖胖推纸箱</a></b><br>把快递纸箱都推到晒得到太阳的地毯格上。<br><a href="https://hicojuxy.github.io/punpun-minis/#sokoban">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#whack"><img width="100%" src="./assets/minis-whack.png" alt="纸箱拍胖胖"></a><br><b><a href="https://punpunmaau.com/minis/#whack">纸箱拍胖胖</a></b><br>逗猫棒轻点偷鱼干的小猫，别吵醒熟睡胖胖。<br><a href="https://hicojuxy.github.io/punpun-minis/#whack">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#bubble"><img width="100%" src="./assets/minis-bubble.png" alt="胖胖泡泡龙"></a><br><b><a href="https://punpunmaau.com/minis/#bubble">胖胖泡泡龙</a></b><br>瞄准墙壁反弹射猫球，震落悬空毛球掉进碗。<br><a href="https://hicojuxy.github.io/punpun-minis/#bubble">备用入口</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#jump"><img width="100%" src="./assets/minis-jump.png" alt="胖胖跳猫爬架"></a><br><b><a href="https://punpunmaau.com/minis/#jump">胖胖跳猫爬架</a></b><br>踩着踏板、软垫和扫地机一路跳上云端猫窝。<br><a href="https://hicojuxy.github.io/punpun-minis/#jump">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#match"><img width="100%" src="./assets/minis-match.png" alt="胖胖消消乐"></a><br><b><a href="https://punpunmaau.com/minis/#match">胖胖消消乐</a></b><br>交换零食凑出激光逗猫棒与彩虹猫罐头连消。<br><a href="https://hicojuxy.github.io/punpun-minis/#match">备用入口</a></td>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#pinball"><img width="100%" src="./assets/minis-pinball.png" alt="胖胖弹珠台"></a><br><b><a href="https://punpunmaau.com/minis/#pinball">胖胖弹珠台</a></b><br>拍动左右猫爪挡板，点亮鱼灯开启双球狂欢。<br><a href="https://hicojuxy.github.io/punpun-minis/#pinball">备用入口</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://punpunmaau.com/minis/#gomoku"><img width="100%" src="./assets/minis-gomoku.png" alt="胖胖五子棋"></a><br><b><a href="https://punpunmaau.com/minis/#gomoku">胖胖五子棋</a></b><br>乳白胖胖对阵芝麻黑猫，挑战三档本地猫棋手。<br><a href="https://hicojuxy.github.io/punpun-minis/#gomoku">备用入口</a></td>
+<td width="67%" colspan="2" valign="middle"><b><a href="https://punpunmaau.com/minis/">十三款胖胖小游戏合集 &amp; 三十二张贴纸册 →</a></b><br>支持手机触屏、电脑键盘、护眼黑夜模式与单文件离线 HTML 下载。<br><a href="https://hicojuxy.github.io/punpun-minis/">GitHub Pages 合集站</a>　·　<a href="https://github.com/hicojuxy/punpun-minis">查看十三款小游戏源码</a></td>
 </tr>
 </table>
-
-[胖胖小游戏合集与贴纸册](https://hicojuxy.github.io/punpun-minis/)　·　[备用站](https://punpun-minis.arisenpin512.chatgpt.site/)　·　[三款游戏的源码](https://github.com/hicojuxy/punpun-minis)
 
 **Steam 创意工坊**　为《欧陆风云 5》和《维多利亚 3》制作了 **11 款多语种模组**，共 7,280 次浏览、2,036 次累计订阅。代表作《1261：裂土黎明》把开局提前到 1261 年，重新设计了 19 个历史局势。
 
